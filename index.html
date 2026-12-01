@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-EU/op6EQhIB2wk4SUJtKts6W4pVziDEJjmhsxQR1Quc='; style-src 'self'; img-src 'self' data:; font-src 'self'; media-src 'self'; connect-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'">
-<title>Waxseal — Private meeting recorder and notes, on your own computer</title>
-<script>(function(){var d=document.documentElement;d.classList.add('js');try{var t=localStorage.getItem('waxseal-theme');if(t==='light'||t==='dark')d.setAttribute('data-theme',t)}catch(e){}var n=navigator,u=n.userAgent,p=(n.userAgentData&&n.userAgentData.platform)||n.platform||'',o='other';if(/Android|iPhone|iPad|iPod/i.test(u)||(/Mac/.test(p)&&n.maxTouchPoints>1))o='mobile';else if(/Mac/i.test(p))o='macos';else if(/Win/i.test(p))o='windows';else if(/Linux|X11/i.test(p)&&!/CrOS/.test(u))o='linux';d.setAttribute('data-os',o);var pi=/[?&]payment_intent=/.test(location.search);if(!pi)try{pi=!!sessionStorage.getItem('waxseal-pi')}catch(e){}if(pi)d.classList.add('has-pi')})();</script>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-7bfVW5eCgIUGbvctHDT/uZhylT9AKmnRgdjBFk+xC4Y='; style-src 'self'; img-src 'self' data:; font-src 'self'; media-src 'self'; connect-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<title>Waxseal — Free, open-source private meeting recorder and notes</title>
+<script>(function(){var d=document.documentElement;d.classList.add('js');try{var t=localStorage.getItem('waxseal-theme');if(t==='light'||t==='dark')d.setAttribute('data-theme',t)}catch(e){}var n=navigator,u=n.userAgent,p=(n.userAgentData&&n.userAgentData.platform)||n.platform||'',o='other';if(/Android|iPhone|iPad|iPod/i.test(u)||(/Mac/.test(p)&&n.maxTouchPoints>1))o='mobile';else if(/Mac/i.test(p))o='macos';else if(/Win/i.test(p))o='windows';else if(/Linux|X11/i.test(p)&&!/CrOS/.test(u))o='linux';d.setAttribute('data-os',o)})();</script>
 <link rel="preload" href="/waxseal-site/assets/fonts/newsreader-roman.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/waxseal-site/assets/fonts/inter-roman.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/waxseal-site/assets/site.css?v=e4c3c2357b" integrity="sha384-3Jp++hNFHyX+Y4MQv1vYfWHX8hJeyYv0FN3sk6SiCvHjxy0OxgvkEFcYilgHeXGi">
-<meta name="description" content="Waxseal records, transcribes and summarizes your calls on your own computer. Nothing leaves it. For attorneys, clinicians, consultants and journalists. US$79, once.">
+<link rel="stylesheet" href="/waxseal-site/assets/site.css?v=ed43a6c457" integrity="sha384-bgwX5vXOauFsBKHg6Kr4Z0wPLGZvgAPrPKt1Y6LAlH8zmuWWClFu0mIbD3SD8x9T">
+<meta name="description" content="Free, open-source private meeting recorder and note-taker. Records, transcribes and summarizes calls on your own computer — no account, no cloud, MIT license.">
 <link rel="canonical" href="https://nearbycoder.github.io/waxseal-site/">
 
 <meta name="color-scheme" content="light dark">
@@ -22,25 +22,26 @@
 <meta property="og:site_name" content="Waxseal">
 <meta property="og:locale" content="en_US">
 <meta property="og:title" content="Waxseal — Meeting notes, sealed.">
-<meta property="og:description" content="Waxseal records, transcribes and summarizes your calls on your own computer. Nothing leaves it. For attorneys, clinicians, consultants and journalists. US$79, once.">
+<meta property="og:description" content="Free, open-source private meeting recorder and note-taker. Records, transcribes and summarizes calls on your own computer — no account, no cloud, MIT license.">
 <meta property="og:url" content="https://nearbycoder.github.io/waxseal-site/">
 <meta property="og:image" content="https://nearbycoder.github.io/waxseal-site/assets/og/home.png">
 <meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Waxseal. Meeting notes, sealed. A private meeting recorder that runs on your own computer.">
+<meta property="og:image:alt" content="Waxseal. Meeting notes, sealed. Free, open-source private meeting recorder that runs on your own computer.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Waxseal — Meeting notes, sealed.">
-<meta name="twitter:description" content="Waxseal records, transcribes and summarizes your calls on your own computer. Nothing leaves it. For attorneys, clinicians, consultants and journalists. US$79, once.">
+<meta name="twitter:description" content="Free, open-source private meeting recorder and note-taker. Records, transcribes and summarizes calls on your own computer — no account, no cloud, MIT license.">
 <meta name="twitter:image" content="https://nearbycoder.github.io/waxseal-site/assets/og/home.png">
-<meta name="twitter:image:alt" content="Waxseal. Meeting notes, sealed. A private meeting recorder that runs on your own computer.">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Waxseal","description":"Waxseal records, transcribes and summarizes your calls on your own computer. Nothing leaves it. For attorneys, clinicians, consultants and journalists. US$79, once.","applicationCategory":"BusinessApplication","applicationSubCategory":"Meeting recorder and note-taker","operatingSystem":"macOS 14.2 or later, Windows 10 or 11 (x64), Linux (x86-64)","softwareVersion":"1.0.0-beta.1","url":"https://nearbycoder.github.io/waxseal-site/","downloadUrl":"https://nearbycoder.github.io/waxseal-site/#download","image":"https://nearbycoder.github.io/waxseal-site/assets/og/home.png","offers":{"@type":"Offer","price":"79.00","priceCurrency":"USD","availability":"https://schema.org/InStock","url":"https://nearbycoder.github.io/waxseal-site/buy/"}}</script>
+<meta name="twitter:image:alt" content="Waxseal. Meeting notes, sealed. Free, open-source private meeting recorder that runs on your own computer.">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Waxseal","description":"Free, open-source private meeting recorder and note-taker. Records, transcribes and summarizes calls on your own computer — no account, no cloud, MIT license.","applicationCategory":"BusinessApplication","applicationSubCategory":"Meeting recorder and note-taker","operatingSystem":"macOS 14.2 or later, Windows 10 or 11 (x64), Linux (x86-64)","softwareVersion":"1.0.0","isAccessibleForFree":true,"license":"https://opensource.org/licenses/MIT","url":"https://nearbycoder.github.io/waxseal-site/","downloadUrl":"https://nearbycoder.github.io/waxseal-site/#download","codeRepository":"https://github.com/nearbycoder/waxseal","image":"https://nearbycoder.github.io/waxseal-site/assets/og/home.png","offers":{"@type":"Offer","price":"0","priceCurrency":"USD","availability":"https://schema.org/InStock"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Waxseal","url":"https://nearbycoder.github.io/waxseal-site/"}</script>
-<script src="/waxseal-site/assets/js/site.js?v=f7c63709e5" integrity="sha384-9jPShNnvVAzBsu4I5dxCHyFjnboJ/5R51JWxWHlue/G4lq5M8gjxUACB0CNA8Kxr" defer></script>
+<script src="/waxseal-site/assets/js/site.js?v=753e22f924" integrity="sha384-PU6UjFjrp0xbc7hWrXQqjDhrXkQaf4ZnSYkrplPeiSXV1mIf51CYQXzBSrZdSDGX" defer></script>
 </head>
 <body class="page-home" data-base="/waxseal-site">
 <a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header">
+  <div class="read-progress" aria-hidden="true"></div>
   <div class="wrap header-inner">
     <a class="brand" href="/waxseal-site/" aria-current="page">
       <img class="brand-mark" src="/waxseal-site/assets/brand/waxseal-mark.svg" width="30" height="30" alt="" decoding="async">
@@ -55,17 +56,20 @@
         <li><a href="#features">Features</a></li>
         <li><a href="#privacy">Privacy</a></li>
         <li><a href="#professions">Professions</a></li>
-        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#open-source">Open source</a></li>
         <li><a href="#faq">FAQ</a></li>
         <li><a href="#download">Download</a></li>
-        <li class="nav-buy"><a href="/waxseal-site/buy/">Buy a license</a></li>
+        <li class="nav-gh"><a href="https://github.com/nearbycoder/waxseal">View source on GitHub</a></li>
       </ul>
     </nav>
     <div class="header-actions">
-      <button class="theme-toggle" type="button" aria-pressed="false" title="Dark theme">
-        <svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor" stroke="none"/></svg><span class="vh">Dark theme</span>
+      <a class="icon-link header-gh" href="https://github.com/nearbycoder/waxseal" aria-label="Waxseal on GitHub" title="View source on GitHub">
+        <svg class="icon" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path fill="currentColor" stroke="none" d="M12 2.2A9.8 9.8 0 0 0 8.9 21.3c.49.09.67-.21.67-.47v-1.66c-2.73.59-3.3-1.31-3.3-1.31-.45-1.14-1.09-1.44-1.09-1.44-.89-.61.07-.6.07-.6.99.07 1.51 1.01 1.51 1.01.87 1.5 2.3 1.07 2.86.82.09-.64.34-1.07.62-1.31-2.18-.25-4.47-1.09-4.47-4.85 0-1.07.38-1.95 1.01-2.64-.1-.25-.44-1.25.1-2.6 0 0 .83-.26 2.71 1.01a9.4 9.4 0 0 1 4.94 0c1.88-1.27 2.71-1.01 2.71-1.01.54 1.35.2 2.35.1 2.6.63.69 1.01 1.57 1.01 2.64 0 3.77-2.29 4.6-4.48 4.84.35.31.67.91.67 1.84v2.73c0 .26.18.57.68.47A9.8 9.8 0 0 0 12 2.2Z"/></svg>
+      </a>
+      <button class="theme-toggle" type="button" aria-pressed="false" title="Toggle light and dark theme">
+        <svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor" stroke="none"/></svg><span class="vh">Toggle light and dark theme</span>
       </button>
-      <a class="btn btn-wax btn-sm header-buy" href="/waxseal-site/buy/">Buy</a>
+      <a class="btn btn-wax btn-sm header-dl" href="#download">Download</a>
     </div>
   </div>
 </header>
@@ -74,95 +78,112 @@
   <div class="wrap">
     <div class="hero-head">
       <div class="masthead">
-        <p class="masthead-item">Private meeting notes</p>
-        <p class="masthead-item masthead-mid">Version <span class="tnum">1.0.0-beta.1</span> · Pre-release</p>
-        <p class="masthead-item masthead-end">macOS · Windows · Linux<span class="masthead-price"> · US$79, once</span></p>
+        <p class="masthead-item">Free · Open source <span class="masthead-lic">(MIT)</span></p>
+        <p class="masthead-item masthead-mid">Version <span class="tnum">1.0.0</span></p>
+        <p class="masthead-item masthead-end">macOS · Windows · Linux · No account</p>
       </div>
       <h1 id="hero-title" class="hero-title">Meeting notes,<br> <em>sealed.</em><span class="hero-seal"><img class="seal seal-press" src="/waxseal-site/assets/brand/waxseal-mark.svg" width="160" height="160" alt="" decoding="async"></span></h1>
-      <p class="deck">Waxseal records, transcribes and summarizes your calls on your own computer — nothing ever leaves it.<sup class="fn-ref"><a href="#note-network" id="ref-network" aria-label="Note 1">1</a></sup> Pay once.</p>
+      <p class="deck"><strong class="deck-lead">Free. Open source. No account.</strong> Waxseal records, transcribes and summarizes your calls on your own computer — nothing ever leaves it.<sup class="fn-ref"><a href="#note-network" id="ref-network" aria-label="Note 1">1</a></sup></p>
       <div class="cta-row">
-        <a class="btn btn-wax btn-lg" href="#download"><svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 4v14M6 12l6 6 6-6M5 21h14"/></svg><span class="os-default">Download the free trial</span><span class="os-label" data-os-label="macos">Download for macOS</span><span class="os-label" data-os-label="windows">Download for Windows</span><span class="os-label" data-os-label="linux">Download for Linux</span></a>
-        <a class="btn btn-line btn-lg" href="/waxseal-site/buy/">Buy a license <span class="price "><span class="price-now">US$79</span> <s class="price-was"><span class="vh">regular price </span>US$99</s></span></a>
+        <a class="btn btn-wax btn-lg" href="#download"><svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 4v14M6 12l6 6 6-6M5 21h14"/></svg><span class="os-default">Download Waxseal</span><span class="os-label" data-os-label="macos">Download for macOS</span><span class="os-label" data-os-label="windows">Download for Windows</span><span class="os-label" data-os-label="linux">Download for Linux</span></a>
+        <a class="btn btn-line btn-lg" href="https://github.com/nearbycoder/waxseal"><svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path fill="currentColor" stroke="none" d="M12 2.2A9.8 9.8 0 0 0 8.9 21.3c.49.09.67-.21.67-.47v-1.66c-2.73.59-3.3-1.31-3.3-1.31-.45-1.14-1.09-1.44-1.09-1.44-.89-.61.07-.6.07-.6.99.07 1.51 1.01 1.51 1.01.87 1.5 2.3 1.07 2.86.82.09-.64.34-1.07.62-1.31-2.18-.25-4.47-1.09-4.47-4.85 0-1.07.38-1.95 1.01-2.64-.1-.25-.44-1.25.1-2.6 0 0 .83-.26 2.71 1.01a9.4 9.4 0 0 1 4.94 0c1.88-1.27 2.71-1.01 2.71-1.01.54 1.35.2 2.35.1 2.6.63.69 1.01 1.57 1.01 2.64 0 3.77-2.29 4.6-4.48 4.84.35.31.67.91.67 1.84v2.73c0 .26.18.57.68.47A9.8 9.8 0 0 0 12 2.2Z"/></svg><span>View source on GitHub</span></a>
       </div>
-      <p class="fineprint">14-day full trial · No account · No card</p>
+      <p class="fineprint">MIT License · Zero telemetry · Runs 100% offline after setup</p>
       <div class="margin-note hero-note" role="note" id="note-network">
-        <p><span class="note-num">1</span>Two kinds of request, and only two: a one-time download of the speech and language models, checked against SHA-256 checksums, and an update check you can switch off. Audio, transcripts and notes are never sent anywhere.</p>
+        <p><span class="note-num">1</span>Two kinds of request, and only two: a one-time download of the speech and language models from Hugging Face, checked against SHA-256 checksums, and an optional update check you can switch off. Audio, transcripts and notes never leave your device.</p>
       </div>
     </div>
+
+    <ul class="spec-strip" aria-label="At a glance">
+      <li><span class="spec-k">Processing</span><strong>100% on-device</strong><span>Whisper + Qwen3 local engines</span></li>
+      <li><span class="spec-k">Vault</span><strong>XChaCha20-Poly1305</strong><span>Keychain or Argon2id passcode</span></li>
+      <li><span class="spec-k">Templates</span><strong>9 built-in formats</strong><span>Law, therapy, consulting &amp; more</span></li>
+      <li><span class="spec-k">License</span><strong>Free · MIT</strong><span>Inspect or build every line</span></li>
+    </ul>
+
     <figure class="plate plate-hero">
       <div class="plate-frame">
-        <div class="plate-media" data-hero-video>
-          <picture class="plate-picture"><source media="(prefers-color-scheme: dark)" srcset="/waxseal-site/assets/demo/hero-poster-dark-480.webp?v=7e5682119f4d 480w, /waxseal-site/assets/demo/hero-poster-dark-640.webp?v=7e5682119f4d 640w, /waxseal-site/assets/demo/hero-poster-dark-800.webp?v=7e5682119f4d 800w, /waxseal-site/assets/demo/hero-poster-dark-960.webp?v=7e5682119f4d 960w, /waxseal-site/assets/demo/hero-poster-dark-1280.webp?v=7e5682119f4d 1280w, /waxseal-site/assets/demo/hero-poster-dark-1600.webp?v=7e5682119f4d 1600w, /waxseal-site/assets/demo/hero-poster-dark-2000.webp?v=7e5682119f4d 2000w, /waxseal-site/assets/demo/hero-poster-dark-2560.webp?v=7e5682119f4d 2560w" sizes="(min-width: 1320px) 1216px, calc(100vw - 2 * clamp(16px, 4vw, 48px) - 24px)" data-dark-source><img src="/waxseal-site/assets/demo/hero-poster-light-1280.webp?v=9f679f72315c" srcset="/waxseal-site/assets/demo/hero-poster-light-480.webp?v=9f679f72315c 480w, /waxseal-site/assets/demo/hero-poster-light-640.webp?v=9f679f72315c 640w, /waxseal-site/assets/demo/hero-poster-light-800.webp?v=9f679f72315c 800w, /waxseal-site/assets/demo/hero-poster-light-960.webp?v=9f679f72315c 960w, /waxseal-site/assets/demo/hero-poster-light-1280.webp?v=9f679f72315c 1280w, /waxseal-site/assets/demo/hero-poster-light-1600.webp?v=9f679f72315c 1600w, /waxseal-site/assets/demo/hero-poster-light-2000.webp?v=9f679f72315c 2000w, /waxseal-site/assets/demo/hero-poster-light-2560.webp?v=9f679f72315c 2560w" sizes="(min-width: 1320px) 1216px, calc(100vw - 2 * clamp(16px, 4vw, 48px) - 24px)" width="2560" height="1600" alt="The Waxseal window: the library of meetings beside the notes from a client intake call, with a summary, the matter and participants, and the facts as stated." fetchpriority="high" decoding="async"></picture>
-          <video class="plate-video" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1" data-webm="/waxseal-site/assets/demo/hero.webm?v=bafae1636b" data-mp4="/waxseal-site/assets/demo/hero.mp4?v=c83f04c7a5"></video>
-          <button class="video-toggle" type="button" hidden><span class="video-toggle-pause"><svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 6v12M15 6v12"/></svg><span>Pause the demo</span></span><span class="video-toggle-play"><svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 5.5v13l11-6.5z"/></svg><span>Play the demo</span></span></button>
+        <div class="plate-media">
+          <picture class="plate-picture"><source media="(prefers-color-scheme: dark)" srcset="/waxseal-site/assets/screens/library-dark-480.webp?v=750d70f8e563 480w, /waxseal-site/assets/screens/library-dark-640.webp?v=750d70f8e563 640w, /waxseal-site/assets/screens/library-dark-800.webp?v=750d70f8e563 800w, /waxseal-site/assets/screens/library-dark-960.webp?v=750d70f8e563 960w, /waxseal-site/assets/screens/library-dark-1280.webp?v=750d70f8e563 1280w, /waxseal-site/assets/screens/library-dark-1600.webp?v=750d70f8e563 1600w, /waxseal-site/assets/screens/library-dark-1960.webp?v=750d70f8e563 1960w" sizes="(min-width: 1320px) 1216px, calc(100vw - 2 * clamp(16px, 4vw, 48px) - 24px)" data-dark-source><img src="/waxseal-site/assets/screens/library-light-1280.webp?v=38f91b1ec719" srcset="/waxseal-site/assets/screens/library-light-480.webp?v=38f91b1ec719 480w, /waxseal-site/assets/screens/library-light-640.webp?v=38f91b1ec719 640w, /waxseal-site/assets/screens/library-light-800.webp?v=38f91b1ec719 800w, /waxseal-site/assets/screens/library-light-960.webp?v=38f91b1ec719 960w, /waxseal-site/assets/screens/library-light-1280.webp?v=38f91b1ec719 1280w, /waxseal-site/assets/screens/library-light-1600.webp?v=38f91b1ec719 1600w, /waxseal-site/assets/screens/library-light-1960.webp?v=38f91b1ec719 1960w" sizes="(min-width: 1320px) 1216px, calc(100vw - 2 * clamp(16px, 4vw, 48px) - 24px)" width="1960" height="1360" alt="Waxseal desktop window showing the meeting library sidebar beside structured legal intake notes with summary, matter details, facts as stated, and action items." fetchpriority="high" decoding="async"></picture>
         </div>
       </div>
-      <figcaption><span class="fig-num">Fig. 1</span> A client call in Waxseal: both sides recorded, transcribed and summarized on the computer it took place on.</figcaption>
+      <figcaption><span class="fig-num">Fig. 1</span> A client intake call in Waxseal: both sides captured, transcribed and structured on the computer it took place on.</figcaption>
     </figure>
   </div>
 </section>
 <section class="section" id="features" aria-labelledby="features-title">
   <div class="wrap">
     <header class="section-head reveal">
-      <p class="kicker"><span class="kicker-sect">§ 1</span><span class="kicker-label">What it does</span></p>
+      <p class="kicker"><span class="kicker-sect">§&nbsp;1</span><span class="kicker-label">What it does</span></p>
       <h2 id="features-title">Waxseal hears both sides, writes the notes, and <em>keeps them to itself.</em></h2>
-      <p class="lede">No bot joins your call and nothing is uploaded. Waxseal captures the audio on your computer, transcribes it as you talk, and drafts notes in the form your work already takes.</p>
+      <p class="lede">No bot joins your call and nothing is uploaded. Waxseal captures your audio locally, transcribes as you talk, and drafts structured notes in the format your work already takes.</p>
     </header>
     <ol class="entries reveal">
       <li class="entry">
         <p class="entry-num" aria-hidden="true">1.1</p>
         <h3>Any call, or the room</h3>
-        <p>Zoom, Google Meet, Microsoft Teams, Webex, Slack huddles, phone calls routed through the computer, or a meeting in the room with the built-in microphone. No bot joins the call.</p>
+        <p>Zoom, Google Meet, Microsoft Teams, Webex, Slack huddles, phone calls routed through your computer, or an in-person meeting with the microphone. No bot joins the call.</p>
       </li>
       <li class="entry">
         <p class="entry-num" aria-hidden="true">1.2</p>
         <h3>Who said what</h3>
-        <p>Your microphone (“Me”) and the computer’s audio (“Them”) are captured as separate channels, so the transcript keeps the two sides apart.</p>
+        <p>Your microphone (“Me”) and system audio (“Them”) are captured on separate channels, so the transcript keeps both sides clearly apart.</p>
       </li>
       <li class="entry">
         <p class="entry-num" aria-hidden="true">1.3</p>
-        <h3>Transcribed as you talk</h3>
-        <p>Whisper runs on your computer, near-live, in about 99 languages with automatic language detection. A custom vocabulary handles names and jargon.</p>
+        <h3>Transcribed on your machine</h3>
+        <p>Whisper runs locally as you talk, across roughly 99 languages with automatic detection. Add a custom vocabulary for client names, case numbers and specialist terms.</p>
       </li>
       <li class="entry">
         <p class="entry-num" aria-hidden="true">1.4</p>
-        <h3>Notes, not just a transcript</h3>
-        <p>A local language model drafts a summary, decisions, action items with owners, and follow-ups, in the format your profession uses.</p>
+        <h3>Notes in your format</h3>
+        <p>A local language model drafts a summary, decisions, action items with owners, and follow-ups using the template your profession already relies on.</p>
       </li>
       <li class="entry">
         <p class="entry-num" aria-hidden="true">1.5</p>
         <h3>Long meetings fit</h3>
-        <p>Long recordings are summarized in sections, then combined. A three-hour deposition fits.</p>
+        <p>Hours-long recordings are summarized in sections and stitched together cleanly, so a three-hour deposition or workshop fits without truncation.</p>
       </li>
       <li class="entry">
         <p class="entry-num" aria-hidden="true">1.6</p>
         <h3>Search, then export</h3>
-        <p>Full-text search across every meeting. Export to Markdown, PDF or Word, or copy the notes into your own records.</p>
+        <p>Instant full-text search across every transcript and note. Export any meeting to Markdown, Word (.docx) or PDF, or copy straight into your own records.</p>
       </li>
     </ol>
     <div class="plates-2up">
       <figure class="plate reveal ">
-      <div class="plate-frame"><div class="plate-media"><picture class="plate-picture"><img src="/waxseal-site/assets/demo/screen-recording-light-1280.webp?v=e0786b7eed6e" srcset="/waxseal-site/assets/demo/screen-recording-light-480.webp?v=e0786b7eed6e 480w, /waxseal-site/assets/demo/screen-recording-light-640.webp?v=e0786b7eed6e 640w, /waxseal-site/assets/demo/screen-recording-light-800.webp?v=e0786b7eed6e 800w, /waxseal-site/assets/demo/screen-recording-light-960.webp?v=e0786b7eed6e 960w, /waxseal-site/assets/demo/screen-recording-light-1280.webp?v=e0786b7eed6e 1280w, /waxseal-site/assets/demo/screen-recording-light-1600.webp?v=e0786b7eed6e 1600w, /waxseal-site/assets/demo/screen-recording-light-2000.webp?v=e0786b7eed6e 2000w, /waxseal-site/assets/demo/screen-recording-light-2560.webp?v=e0786b7eed6e 2560w" sizes="(min-width: 1320px) 600px, (min-width: 800px) 46vw, 100vw" width="2560" height="1600" alt="The recording view: two level meters, one for your microphone and one for the call, and a running timer." loading="lazy" decoding="async"></picture></div></div>
-      <figcaption><span class="fig-num">Fig. 2</span> Recording. Your side and theirs, captured as separate channels.</figcaption>
+      <div class="plate-frame"><div class="plate-media"><picture class="plate-picture"><source media="(prefers-color-scheme: dark)" srcset="/waxseal-site/assets/screens/recording-dark-480.webp?v=7a118e876783 480w, /waxseal-site/assets/screens/recording-dark-640.webp?v=7a118e876783 640w, /waxseal-site/assets/screens/recording-dark-800.webp?v=7a118e876783 800w, /waxseal-site/assets/screens/recording-dark-960.webp?v=7a118e876783 960w, /waxseal-site/assets/screens/recording-dark-1280.webp?v=7a118e876783 1280w, /waxseal-site/assets/screens/recording-dark-1600.webp?v=7a118e876783 1600w, /waxseal-site/assets/screens/recording-dark-1960.webp?v=7a118e876783 1960w" sizes="(min-width: 1320px) 600px, (min-width: 800px) 46vw, 100vw" data-dark-source><img src="/waxseal-site/assets/screens/recording-light-1280.webp?v=2c910460b199" srcset="/waxseal-site/assets/screens/recording-light-480.webp?v=2c910460b199 480w, /waxseal-site/assets/screens/recording-light-640.webp?v=2c910460b199 640w, /waxseal-site/assets/screens/recording-light-800.webp?v=2c910460b199 800w, /waxseal-site/assets/screens/recording-light-960.webp?v=2c910460b199 960w, /waxseal-site/assets/screens/recording-light-1280.webp?v=2c910460b199 1280w, /waxseal-site/assets/screens/recording-light-1600.webp?v=2c910460b199 1600w, /waxseal-site/assets/screens/recording-light-1960.webp?v=2c910460b199 1960w" sizes="(min-width: 1320px) 600px, (min-width: 800px) 46vw, 100vw" width="1960" height="1360" alt="Waxseal recording view showing the elapsed timer, Mark moment and Stop buttons, and separate live level meters for Me (microphone) and Them (system audio)." loading="lazy" decoding="async"></picture></div></div>
+      <figcaption><span class="fig-num">Fig. 2</span> Recording. Your microphone and the other side of the call, captured on separate channels.</figcaption>
     </figure>
       <figure class="plate reveal ">
-      <div class="plate-frame"><div class="plate-media"><picture class="plate-picture"><img src="/waxseal-site/assets/demo/screen-transcript-light-1280.webp?v=5b682d5ff589" srcset="/waxseal-site/assets/demo/screen-transcript-light-480.webp?v=5b682d5ff589 480w, /waxseal-site/assets/demo/screen-transcript-light-640.webp?v=5b682d5ff589 640w, /waxseal-site/assets/demo/screen-transcript-light-800.webp?v=5b682d5ff589 800w, /waxseal-site/assets/demo/screen-transcript-light-960.webp?v=5b682d5ff589 960w, /waxseal-site/assets/demo/screen-transcript-light-1280.webp?v=5b682d5ff589 1280w, /waxseal-site/assets/demo/screen-transcript-light-1600.webp?v=5b682d5ff589 1600w, /waxseal-site/assets/demo/screen-transcript-light-2000.webp?v=5b682d5ff589 2000w, /waxseal-site/assets/demo/screen-transcript-light-2560.webp?v=5b682d5ff589 2560w" sizes="(min-width: 1320px) 600px, (min-width: 800px) 46vw, 100vw" width="2560" height="1600" alt="A transcript with each line labelled by speaker, Me or the client by name, and a timestamp beside each line." loading="lazy" decoding="async"></picture></div></div>
-      <figcaption><span class="fig-num">Fig. 3</span> The transcript, written as you talk, with the two sides kept apart.</figcaption>
+      <div class="plate-frame"><div class="plate-media"><picture class="plate-picture"><source media="(prefers-color-scheme: dark)" srcset="/waxseal-site/assets/screens/transcript-dark-480.webp?v=23cad10545f1 480w, /waxseal-site/assets/screens/transcript-dark-640.webp?v=23cad10545f1 640w, /waxseal-site/assets/screens/transcript-dark-800.webp?v=23cad10545f1 800w, /waxseal-site/assets/screens/transcript-dark-960.webp?v=23cad10545f1 960w, /waxseal-site/assets/screens/transcript-dark-1280.webp?v=23cad10545f1 1280w, /waxseal-site/assets/screens/transcript-dark-1600.webp?v=23cad10545f1 1600w, /waxseal-site/assets/screens/transcript-dark-1960.webp?v=23cad10545f1 1960w" sizes="(min-width: 1320px) 600px, (min-width: 800px) 46vw, 100vw" data-dark-source><img src="/waxseal-site/assets/screens/transcript-light-1280.webp?v=f9b50f0c891e" srcset="/waxseal-site/assets/screens/transcript-light-480.webp?v=f9b50f0c891e 480w, /waxseal-site/assets/screens/transcript-light-640.webp?v=f9b50f0c891e 640w, /waxseal-site/assets/screens/transcript-light-800.webp?v=f9b50f0c891e 800w, /waxseal-site/assets/screens/transcript-light-960.webp?v=f9b50f0c891e 960w, /waxseal-site/assets/screens/transcript-light-1280.webp?v=f9b50f0c891e 1280w, /waxseal-site/assets/screens/transcript-light-1600.webp?v=f9b50f0c891e 1600w, /waxseal-site/assets/screens/transcript-light-1960.webp?v=f9b50f0c891e 1960w" sizes="(min-width: 1320px) 600px, (min-width: 800px) 46vw, 100vw" width="1960" height="1360" alt="Waxseal transcript view showing timestamped lines separated by speaker label, with audio playback controls." loading="lazy" decoding="async"></picture></div></div>
+      <figcaption><span class="fig-num">Fig. 3</span> The transcript, written locally as you talk, with timestamps and speaker separation.</figcaption>
     </figure>
     </div>
     <div class="plate-row">
       <figure class="plate reveal plate-wide">
-      <div class="plate-frame"><div class="plate-media"><picture class="plate-picture"><source media="(prefers-color-scheme: dark)" srcset="/waxseal-site/assets/demo/screen-notes-dark-480.webp?v=17f7544d9c81 480w, /waxseal-site/assets/demo/screen-notes-dark-640.webp?v=17f7544d9c81 640w, /waxseal-site/assets/demo/screen-notes-dark-800.webp?v=17f7544d9c81 800w, /waxseal-site/assets/demo/screen-notes-dark-960.webp?v=17f7544d9c81 960w, /waxseal-site/assets/demo/screen-notes-dark-1280.webp?v=17f7544d9c81 1280w, /waxseal-site/assets/demo/screen-notes-dark-1600.webp?v=17f7544d9c81 1600w, /waxseal-site/assets/demo/screen-notes-dark-2000.webp?v=17f7544d9c81 2000w, /waxseal-site/assets/demo/screen-notes-dark-2560.webp?v=17f7544d9c81 2560w" sizes="(min-width: 1320px) 800px, (min-width: 900px) 64vw, 100vw" data-dark-source><img src="/waxseal-site/assets/demo/screen-notes-light-1280.webp?v=98bb5244c7ef" srcset="/waxseal-site/assets/demo/screen-notes-light-480.webp?v=98bb5244c7ef 480w, /waxseal-site/assets/demo/screen-notes-light-640.webp?v=98bb5244c7ef 640w, /waxseal-site/assets/demo/screen-notes-light-800.webp?v=98bb5244c7ef 800w, /waxseal-site/assets/demo/screen-notes-light-960.webp?v=98bb5244c7ef 960w, /waxseal-site/assets/demo/screen-notes-light-1280.webp?v=98bb5244c7ef 1280w, /waxseal-site/assets/demo/screen-notes-light-1600.webp?v=98bb5244c7ef 1600w, /waxseal-site/assets/demo/screen-notes-light-2000.webp?v=98bb5244c7ef 2000w, /waxseal-site/assets/demo/screen-notes-light-2560.webp?v=98bb5244c7ef 2560w" sizes="(min-width: 1320px) 800px, (min-width: 900px) 64vw, 100vw" width="2560" height="1600" alt="Structured notes from a consulting review: findings, recommendations, risks, a decision, and an action item with its owner and due date." loading="lazy" decoding="async"></picture></div></div>
-      <figcaption><span class="fig-num">Fig. 4</span> Notes: summary, decisions, action items with owners, follow-ups.</figcaption>
+      <div class="plate-frame"><div class="plate-media"><picture class="plate-picture"><source media="(prefers-color-scheme: dark)" srcset="/waxseal-site/assets/screens/consulting-dark-480.webp?v=fe68901147ab 480w, /waxseal-site/assets/screens/consulting-dark-640.webp?v=fe68901147ab 640w, /waxseal-site/assets/screens/consulting-dark-800.webp?v=fe68901147ab 800w, /waxseal-site/assets/screens/consulting-dark-960.webp?v=fe68901147ab 960w, /waxseal-site/assets/screens/consulting-dark-1280.webp?v=fe68901147ab 1280w, /waxseal-site/assets/screens/consulting-dark-1600.webp?v=fe68901147ab 1600w, /waxseal-site/assets/screens/consulting-dark-1960.webp?v=fe68901147ab 1960w" sizes="(min-width: 1320px) 800px, (min-width: 900px) 64vw, 100vw" data-dark-source><img src="/waxseal-site/assets/screens/consulting-light-1280.webp?v=40416511d68c" srcset="/waxseal-site/assets/screens/consulting-light-480.webp?v=40416511d68c 480w, /waxseal-site/assets/screens/consulting-light-640.webp?v=40416511d68c 640w, /waxseal-site/assets/screens/consulting-light-800.webp?v=40416511d68c 800w, /waxseal-site/assets/screens/consulting-light-960.webp?v=40416511d68c 960w, /waxseal-site/assets/screens/consulting-light-1280.webp?v=40416511d68c 1280w, /waxseal-site/assets/screens/consulting-light-1600.webp?v=40416511d68c 1600w, /waxseal-site/assets/screens/consulting-light-1960.webp?v=40416511d68c 1960w" sizes="(min-width: 1320px) 800px, (min-width: 900px) 64vw, 100vw" width="1960" height="1360" alt="Structured consulting recap in Waxseal with summary, context, findings, recommendations, risks and action items." loading="lazy" decoding="async"></picture></div></div>
+      <figcaption><span class="fig-num">Fig. 4</span> Structured notes: summary, decisions, action items with owners, and follow-ups.</figcaption>
     </figure>
       <div class="plate-aside">
-        <h3>Your notes, in your records</h3>
-        <p>Export any meeting to Markdown, PDF or Word, or copy it into your case-management system, EHR or CRM. Nothing is locked into Waxseal.</p>
+        <h3>Find any word in seconds</h3>
+        <p>Full-text search spans every title, summary, note and spoken transcript line inside your encrypted local library — completely offline.</p>
         <figure class="plate reveal plate-small">
-      <div class="plate-frame"><div class="plate-media"><picture class="plate-picture"><img src="/waxseal-site/assets/demo/screen-search-light-1280.webp?v=1b72e47a9815" srcset="/waxseal-site/assets/demo/screen-search-light-480.webp?v=1b72e47a9815 480w, /waxseal-site/assets/demo/screen-search-light-640.webp?v=1b72e47a9815 640w, /waxseal-site/assets/demo/screen-search-light-800.webp?v=1b72e47a9815 800w, /waxseal-site/assets/demo/screen-search-light-960.webp?v=1b72e47a9815 960w, /waxseal-site/assets/demo/screen-search-light-1280.webp?v=1b72e47a9815 1280w, /waxseal-site/assets/demo/screen-search-light-1600.webp?v=1b72e47a9815 1600w, /waxseal-site/assets/demo/screen-search-light-2000.webp?v=1b72e47a9815 2000w, /waxseal-site/assets/demo/screen-search-light-2560.webp?v=1b72e47a9815 2560w" sizes="(min-width: 1320px) 380px, (min-width: 900px) 30vw, 100vw" width="2560" height="1600" alt="Search results for the word contract across two meetings, each with an excerpt around the match." loading="lazy" decoding="async"></picture></div></div>
-      <figcaption><span class="fig-num">Fig. 5</span> Full-text search across every meeting.</figcaption>
+      <div class="plate-frame"><div class="plate-media"><picture class="plate-picture"><source media="(prefers-color-scheme: dark)" srcset="/waxseal-site/assets/screens/search-dark-480.webp?v=43de83d10dc4 480w, /waxseal-site/assets/screens/search-dark-640.webp?v=43de83d10dc4 640w, /waxseal-site/assets/screens/search-dark-800.webp?v=43de83d10dc4 800w, /waxseal-site/assets/screens/search-dark-960.webp?v=43de83d10dc4 960w, /waxseal-site/assets/screens/search-dark-1280.webp?v=43de83d10dc4 1280w, /waxseal-site/assets/screens/search-dark-1600.webp?v=43de83d10dc4 1600w, /waxseal-site/assets/screens/search-dark-1960.webp?v=43de83d10dc4 1960w" sizes="(min-width: 1320px) 380px, (min-width: 900px) 30vw, 100vw" data-dark-source><img src="/waxseal-site/assets/screens/search-light-1280.webp?v=4bc26a6c085b" srcset="/waxseal-site/assets/screens/search-light-480.webp?v=4bc26a6c085b 480w, /waxseal-site/assets/screens/search-light-640.webp?v=4bc26a6c085b 640w, /waxseal-site/assets/screens/search-light-800.webp?v=4bc26a6c085b 800w, /waxseal-site/assets/screens/search-light-960.webp?v=4bc26a6c085b 960w, /waxseal-site/assets/screens/search-light-1280.webp?v=4bc26a6c085b 1280w, /waxseal-site/assets/screens/search-light-1600.webp?v=4bc26a6c085b 1600w, /waxseal-site/assets/screens/search-light-1960.webp?v=4bc26a6c085b 1960w" sizes="(min-width: 1320px) 380px, (min-width: 900px) 30vw, 100vw" width="1960" height="1360" alt="Waxseal full-text search showing highlighted matching excerpts across multiple meetings." loading="lazy" decoding="async"></picture></div></div>
+      <figcaption><span class="fig-num">Fig. 5</span> Instant offline search across every meeting.</figcaption>
     </figure>
       </div>
+    </div>
+    <div class="plate-row plate-row-flip">
+      <div class="plate-aside reveal">
+        <h3>Your notes, in your own records</h3>
+        <p>Export any meeting to Markdown, Word (.docx) or PDF — notes alone or alongside the full timestamped transcript — or copy directly into your case-management system, EHR or CRM. Nothing is ever locked inside Waxseal.</p>
+        <p class="aside-link"><a href="https://github.com/nearbycoder/waxseal/blob/main/docs/USER-GUIDE.md#9-exporting-and-file-formats">See export formats in the User Guide &rarr;</a></p>
+      </div>
+      <figure class="plate reveal plate-wide">
+      <div class="plate-frame"><div class="plate-media"><picture class="plate-picture"><source media="(prefers-color-scheme: dark)" srcset="/waxseal-site/assets/screens/export-menu-dark-480.webp?v=d2e88c2f97bf 480w, /waxseal-site/assets/screens/export-menu-dark-640.webp?v=d2e88c2f97bf 640w, /waxseal-site/assets/screens/export-menu-dark-800.webp?v=d2e88c2f97bf 800w, /waxseal-site/assets/screens/export-menu-dark-960.webp?v=d2e88c2f97bf 960w, /waxseal-site/assets/screens/export-menu-dark-1280.webp?v=d2e88c2f97bf 1280w, /waxseal-site/assets/screens/export-menu-dark-1600.webp?v=d2e88c2f97bf 1600w, /waxseal-site/assets/screens/export-menu-dark-1960.webp?v=d2e88c2f97bf 1960w" sizes="(min-width: 1320px) 800px, (min-width: 900px) 64vw, 100vw" data-dark-source><img src="/waxseal-site/assets/screens/export-menu-light-1280.webp?v=ea1187dbeb2f" srcset="/waxseal-site/assets/screens/export-menu-light-480.webp?v=ea1187dbeb2f 480w, /waxseal-site/assets/screens/export-menu-light-640.webp?v=ea1187dbeb2f 640w, /waxseal-site/assets/screens/export-menu-light-800.webp?v=ea1187dbeb2f 800w, /waxseal-site/assets/screens/export-menu-light-960.webp?v=ea1187dbeb2f 960w, /waxseal-site/assets/screens/export-menu-light-1280.webp?v=ea1187dbeb2f 1280w, /waxseal-site/assets/screens/export-menu-light-1600.webp?v=ea1187dbeb2f 1600w, /waxseal-site/assets/screens/export-menu-light-1960.webp?v=ea1187dbeb2f 1960w" sizes="(min-width: 1320px) 800px, (min-width: 900px) 64vw, 100vw" width="1960" height="1360" alt="Waxseal export menu offering Markdown, Word (.docx), PDF and clipboard copy options." loading="lazy" decoding="async"></picture></div></div>
+      <figcaption><span class="fig-num">Fig. 6</span> Export to Markdown, Word, PDF or clipboard in one click.</figcaption>
+    </figure>
     </div>
   </div>
 </section>
@@ -174,7 +195,7 @@
 <section class="section section-privacy" id="privacy" aria-labelledby="privacy-title">
   <div class="wrap">
     <header class="section-head reveal">
-      <p class="kicker"><span class="kicker-sect">§ 2</span><span class="kicker-label">Privacy</span></p>
+      <p class="kicker"><span class="kicker-sect">§&nbsp;2</span><span class="kicker-label">Privacy</span></p>
       <h2 id="privacy-title">Sealed at the source. <em>Opened only by you.</em></h2>
     </header>
     <div class="privacy-lead">
@@ -188,44 +209,45 @@
           <li><span class="pipe-num" aria-hidden="true">i</span><strong>Capture</strong><span>Microphone and system audio, as two channels</span></li>
           <li><span class="pipe-num" aria-hidden="true">ii</span><strong>Transcribe</strong><span>Whisper, on the device, as you talk</span></li>
           <li><span class="pipe-num" aria-hidden="true">iii</span><strong>Summarize</strong><span>A local language model writes the notes</span></li>
-          <li><span class="pipe-num" aria-hidden="true">iv</span><strong>Keep</strong><span>An encrypted library on your own disk</span></li>
+          <li><span class="pipe-num" aria-hidden="true">iv</span><strong>Keep</strong><span>An encrypted vault on your own disk</span></li>
         </ol>
       </div>
       <ul class="pipe-edges">
-        <li><span class="edge-tag">Fetched once</span><span>The speech and language models, from Hugging Face, each checked against its SHA-256 checksum.</span></li>
-        <li><span class="edge-tag">Fetched, optional</span><span>A small update file from this website. You can switch it off.</span></li>
-        <li class="edge-never"><span class="edge-tag">Never sent</span><span>Audio, transcripts, notes, or anything about how you use the app.</span></li>
+        <li><span class="edge-tag">Fetched once</span><span>The speech and language models, from Hugging Face, each verified against a hard-coded SHA-256 checksum.</span></li>
+        <li><span class="edge-tag">Fetched, optional</span><span>A small Ed25519-signed update manifest from this site. Switch it off anytime in Settings.</span></li>
+        <li class="edge-never"><span class="edge-tag">Never sent</span><span>Audio, transcripts, notes, crash dumps, or anything about how you use the app.</span></li>
       </ul>
-      <figcaption><span class="fig-num">Fig. 6</span> Everything happens inside the seal.</figcaption>
+      <figcaption><span class="fig-num">Fig. 7</span> Everything happens inside the seal.</figcaption>
     </figure>
 
     <div class="privacy-grid">
       <div class="privacy-stays">
         <h3>What stays on your computer</h3>
         <ul class="ledger">
-          <li>Recordings<span>unless you have audio deleted after transcription</span></li>
-          <li>Transcripts</li>
-          <li>Notes and summaries</li>
-          <li>The search index</li>
-          <li>Templates and custom vocabulary</li>
-          <li>Your license key</li>
+          <li>Recordings<span>unless you enable auto-delete after transcription</span></li>
+          <li>Transcripts &amp; speaker labels</li>
+          <li>Notes &amp; summaries</li>
+          <li>The full-text search index</li>
+          <li>Templates &amp; custom vocabulary</li>
         </ul>
         <p class="ledger-total">In short, everything.</p>
       </div>
       <div class="privacy-schedule">
-        <table class="schedule">
-          <caption><span class="schedule-label">Schedule A</span> Every network request the app makes</caption>
-          <thead>
-            <tr><th scope="col">Request</th><th scope="col">Goes to</th><th scope="col">When</th></tr>
-          </thead>
-          <tbody>
-            <tr><th scope="row">Model download<span>A public model file, verified by SHA-256 before use</span></th><td>Hugging Face</td><td>Once, at setup</td></tr>
-            <tr><th scope="row">Update check<span>A small public file naming the latest version</span></th><td>This website</td><td>Unless you switch it off</td></tr>
-            <tr class="schedule-none"><th scope="row">Anything else</th><td>—</td><td>Never</td></tr>
-          </tbody>
-        </table>
+        <div class="table-scroll">
+          <table class="schedule">
+            <caption><span class="schedule-label">Schedule A</span> Every network request the app makes</caption>
+            <thead>
+              <tr><th scope="col">Request</th><th scope="col">Host</th><th scope="col">When</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Model download<span>Public GGUF model weights, SHA-256 verified before use</span></th><td>huggingface.co</td><td>Once, at setup</td></tr>
+              <tr><th scope="row">Update check<span>Signed JSON manifest naming the latest release</span></th><td>nearbycoder.github.io</td><td>Optional (switch off anytime)</td></tr>
+              <tr class="schedule-none"><th scope="row">Anything else</th><td>—</td><td>Never</td></tr>
+            </tbody>
+          </table>
+        </div>
         <div class="margin-note" role="note">
-          <p>Even activation is offline. A license key is a signed certificate, checked on your computer against a public key built into the app; no server is contacted.</p>
+          <p>Don’t take a privacy schedule on faith — Waxseal is MIT open source. Every network endpoint is inspectable in <a href="https://github.com/nearbycoder/waxseal/blob/main/PRIVACY.md">PRIVACY.md</a> and the Rust source tree.</p>
         </div>
       </div>
     </div>
@@ -233,34 +255,35 @@
     <div class="privacy-cols">
       <div>
         <h3>Encrypted at rest</h3>
-        <p>Your library is encrypted with XChaCha20-Poly1305. The key is kept in your operating system’s keychain or, if you set a passcode, locked with one derived from it using Argon2id. Audio can be deleted automatically as soon as it has been transcribed.</p>
+        <p>Your library is encrypted with XChaCha20-Poly1305. The key lives in your operating system’s keychain or, if you set a passcode, locked with Argon2id. Audio can be deleted automatically right after transcription.</p>
       </div>
       <div>
         <h3>No account. No telemetry.</h3>
-        <p>There is nothing to sign up for and no usage data to collect: no calendar connection, no contacts, no cloud. After the one-time model download, Waxseal works offline.</p>
+        <p>Nothing to sign up for and no usage data collected: no calendar connection, no contacts sync, no cloud backend. Once models are downloaded (or pre-placed locally), Waxseal works 100% offline.</p>
       </div>
       <div>
         <h3>Consent, built in</h3>
-        <p>Before every recording, Waxseal reminds you to tell the other side. Recording laws differ: some places need one party’s consent, others everyone’s. <a href="/waxseal-site/consent/">Read the recording-consent guide</a>.</p>
+        <p>Before every recording, Waxseal reminds you to inform the other side. Recording laws vary: some places need one party’s consent, others everyone’s. <a href="/waxseal-site/consent/">Read the recording-consent guide</a>.</p>
       </div>
     </div>
-    <p class="privacy-foot">Optional: Waxseal can notice when a Zoom, Teams, Webex, FaceTime or browser call starts and offer to record it. It asks; you decide.</p>
+    <p class="privacy-foot">Optional: Waxseal can notice locally when a Zoom, Teams, Webex, FaceTime or browser call starts and offer to record it. It asks; you decide.</p>
   </div>
 </section>
 <section class="section" id="professions" aria-labelledby="professions-title">
   <div class="wrap">
     <header class="section-head reveal">
-      <p class="kicker"><span class="kicker-sect">§ 3</span><span class="kicker-label">For your profession</span></p>
+      <p class="kicker"><span class="kicker-sect">§&nbsp;3</span><span class="kicker-label">For your profession</span></p>
       <h2 id="professions-title">Notes in the form your work <em>already takes.</em></h2>
-      <p class="lede">Choose a template and Waxseal writes to it: the headings, the order, the level of detail. Use the built-in templates for law, therapy, consulting, sales, interviews and lectures, or write your own.</p>
+      <p class="lede">Choose from nine built-in templates — General, Legal memo, SOAP, DAP, Consulting recap, Sales call, Journalist interview, Financial advisor review and Lecture — or write your own.</p>
     </header>
     <div class="specimens reveal" data-tabs>
       <div class="tablist" role="tablist" aria-label="Note templates" aria-orientation="vertical">
         <button class="tab" type="button" role="tab" id="tab-legal" aria-controls="panel-legal" aria-selected="true"><span class="tab-who">Attorneys</span><span class="tab-what">Legal memo</span></button>
-        <button class="tab" type="button" role="tab" id="tab-therapy" aria-controls="panel-therapy" aria-selected="false" tabindex="-1"><span class="tab-who">Therapists &amp; clinicians</span><span class="tab-what">Progress note</span></button>
-        <button class="tab" type="button" role="tab" id="tab-consulting" aria-controls="panel-consulting" aria-selected="false" tabindex="-1"><span class="tab-who">Consultants &amp; advisors</span><span class="tab-what">Client recap</span></button>
+        <button class="tab" type="button" role="tab" id="tab-therapy" aria-controls="panel-therapy" aria-selected="false" tabindex="-1"><span class="tab-who">Therapists &amp; clinicians</span><span class="tab-what">SOAP &amp; DAP notes</span></button>
+        <button class="tab" type="button" role="tab" id="tab-consulting" aria-controls="panel-consulting" aria-selected="false" tabindex="-1"><span class="tab-who">Consultants</span><span class="tab-what">Consulting recap</span></button>
+        <button class="tab" type="button" role="tab" id="tab-advisor" aria-controls="panel-advisor" aria-selected="false" tabindex="-1"><span class="tab-who">Financial advisors</span><span class="tab-what">Client review</span></button>
         <button class="tab" type="button" role="tab" id="tab-sales" aria-controls="panel-sales" aria-selected="false" tabindex="-1"><span class="tab-who">Sales</span><span class="tab-what">Call summary</span></button>
-        <button class="tab" type="button" role="tab" id="tab-interview" aria-controls="panel-interview" aria-selected="false" tabindex="-1"><span class="tab-who">Journalists</span><span class="tab-what">Interview</span></button>
+        <button class="tab" type="button" role="tab" id="tab-interview" aria-controls="panel-interview" aria-selected="false" tabindex="-1"><span class="tab-who">Journalists</span><span class="tab-what">Interview notes</span></button>
         <button class="tab" type="button" role="tab" id="tab-lecture" aria-controls="panel-lecture" aria-selected="false" tabindex="-1"><span class="tab-who">Educators &amp; students</span><span class="tab-what">Lecture notes</span></button>
       </div>
       <div class="panels">
@@ -273,13 +296,13 @@
         <p class="spec-type">Memorandum</p>
         <p class="spec-flag">Privileged and confidential · Attorney work product</p>
         <dl class="spec-meta">
-          <div><dt>Re</dt><dd>Okafor, initial client interview</dd></div>
-          <div><dt>Recorded</dt><dd>14 October · 52 min</dd></div>
+          <div><dt>Re</dt><dd>Rivera v. Northwind — initial intake</dd></div>
+          <div><dt>Recorded</dt><dd>2 December · 38 min</dd></div>
         </dl>
       </header>
       <h4>Summary</h4>
-      <p>The client describes her termination on 2 September, eleven days after she reported unpaid overtime to her supervisor. She has kept her time sheets and two text messages from the supervisor.</p>
-      <h4>Key facts</h4>
+      <p>The client describes her termination eleven days after reporting unpaid overtime to her supervisor. She kept her time sheets and two text messages from the supervisor.</p>
+      <h4>Facts as stated</h4>
       <ul>
         <li>Employed four years as a shift lead; no prior discipline. <span class="ts">00:06:12</span></li>
         <li>Reported unpaid overtime by email on 22 August. <span class="ts">00:11:40</span></li>
@@ -287,21 +310,21 @@
       </ul>
       <h4>Issues</h4>
       <ul>
-        <li>Possible retaliation claim; the timing is close.</li>
+        <li>Possible retaliation claim; the eleven-day gap is narrow.</li>
         <li>Confirm whether a severance agreement was offered or signed.</li>
       </ul>
       <h4>Action items</h4>
       <ul class="spec-actions">
-        <li><span>Request the personnel file</span><span>M. Reyes · by 21 Oct</span></li>
-        <li><span>Send time sheets and texts</span><span>Client · by 17 Oct</span></li>
+        <li><span>Request the personnel file</span><span>M. Reyes · by 9 Dec</span></li>
+        <li><span>Send time sheets and texts</span><span>Client · by 5 Dec</span></li>
       </ul>
             <p class="spec-foot">Illustrative specimen · written from a fictional conversation</p>
           </article>
         </div>
         <div class="panel" role="tabpanel" id="panel-therapy" aria-labelledby="tab-therapy" tabindex="0">
-          <h3 class="panel-title">Progress note <span>for therapists &amp; clinicians</span></h3>
-          <p class="panel-intro">A progress note in SOAP or DAP form, drafted from the session for you to review, correct and sign off.</p>
-          <article class="specimen" aria-label="Illustrative progress note">
+          <h3 class="panel-title">SOAP &amp; DAP notes <span>for therapists &amp; clinicians</span></h3>
+          <p class="panel-intro">A progress note in SOAP or DAP form, drafted locally from the session for you to review, correct and sign off in your EHR.</p>
+          <article class="specimen" aria-label="Illustrative soap & dap notes">
             
       <header class="spec-head">
         <p class="spec-type">Progress note · SOAP</p>
@@ -316,17 +339,17 @@
         <div><dt>A</dt><dd>Progress toward the sleep goal. Anxiety persists around performance reviews; avoidance has decreased.</dd></div>
         <div><dt>P</dt><dd>Continue the sleep log. Introduce the cognitive restructuring worksheet. Next session in one week.</dd></div>
       </dl>
-      <p class="spec-aside">Also available as DAP: Data, Assessment, Plan.</p>
+      <p class="spec-aside">Also includes a dedicated DAP template: Data, Assessment, Plan.</p>
             <p class="spec-foot">Illustrative specimen · written from a fictional conversation</p>
           </article>
         </div>
         <div class="panel" role="tabpanel" id="panel-consulting" aria-labelledby="tab-consulting" tabindex="0">
-          <h3 class="panel-title">Client recap <span>for consultants &amp; advisors</span></h3>
-          <p class="panel-intro">A recap you can send the same afternoon: what was decided, who owns each action, and what is still open.</p>
-          <article class="specimen" aria-label="Illustrative client recap">
+          <h3 class="panel-title">Consulting recap <span>for consultants</span></h3>
+          <p class="panel-intro">A recap you can send the same afternoon: findings, recommendations, risks, decisions, and who owns each follow-up.</p>
+          <article class="specimen" aria-label="Illustrative consulting recap">
             
       <header class="spec-head">
-        <p class="spec-type">Client recap</p>
+        <p class="spec-type">Consulting recap</p>
         <dl class="spec-meta">
           <div><dt>Meeting</dt><dd>Operating model review, week 3</dd></div>
           <div><dt>Recorded</dt><dd>38 min</dd></div>
@@ -336,7 +359,7 @@
       <p>The client agreed to pilot the consolidated intake process in two regions before any wider rollout.</p>
       <h4>Decisions</h4>
       <ul>
-        <li>Pilot in the North and Coastal regions from 1 November.</li>
+        <li>Pilot in the North and Coastal regions from 1 January.</li>
         <li>Weekly reporting moves to Thursdays.</li>
       </ul>
       <h4>Action items</h4>
@@ -344,14 +367,41 @@
         <li><span>Draft pilot success criteria</span><span>Me · Friday</span></li>
         <li><span>Share current intake volumes</span><span>D. Lindqvist · Wednesday</span></li>
       </ul>
-      <h4>Follow-ups</h4>
-      <ul><li>Confirm who owns the budget for phase two.</li></ul>
+      <h4>Risks &amp; constraints</h4>
+      <ul><li>Confirm who owns the budget for phase two before vendor selection.</li></ul>
+            <p class="spec-foot">Illustrative specimen · written from a fictional conversation</p>
+          </article>
+        </div>
+        <div class="panel" role="tabpanel" id="panel-advisor" aria-labelledby="tab-advisor" tabindex="0">
+          <h3 class="panel-title">Client review <span>for financial advisors</span></h3>
+          <p class="panel-intro">Client objectives, life changes, recommendations, explicit client instructions and fee disclosures captured cleanly for compliance.</p>
+          <article class="specimen" aria-label="Illustrative client review">
+            
+      <header class="spec-head">
+        <p class="spec-type">Client review</p>
+        <dl class="spec-meta">
+          <div><dt>Client</dt><dd>H. &amp; S. Patel — annual portfolio review</dd></div>
+          <div><dt>Recorded</dt><dd>46 min</dd></div>
+        </dl>
+      </header>
+      <h4>Situation &amp; changes</h4>
+      <p>Planning to retire in four years rather than six; liquid cash reserve increased following property sale.</p>
+      <h4>Recommendations</h4>
+      <ul>
+        <li>Rebalance equity exposure from 75% toward 60/40 over two quarters.</li>
+        <li>Fund a two-year short-term Treasury ladder for initial retirement withdrawals.</li>
+      </ul>
+      <h4>Client instructions</h4>
+      <ul class="spec-actions">
+        <li><span>Proceed with Q1 rebalance tranche</span><span>Confirmed · 00:31:18</span></li>
+        <li><span>Send updated IPS and fee schedule</span><span>Me · by Friday</span></li>
+      </ul>
             <p class="spec-foot">Illustrative specimen · written from a fictional conversation</p>
           </article>
         </div>
         <div class="panel" role="tabpanel" id="panel-sales" aria-labelledby="tab-sales" tabindex="0">
           <h3 class="panel-title">Call summary <span>for sales</span></h3>
-          <p class="panel-intro">The situation, the concerns, what was agreed and the next steps, ready for your own records or CRM.</p>
+          <p class="panel-intro">Prospect context, pain points, budget and timeline, objections and next steps — ready for your own records or CRM.</p>
           <article class="specimen" aria-label="Illustrative call summary">
             
       <header class="spec-head">
@@ -362,26 +412,26 @@
         </dl>
       </header>
       <h4>Situation</h4>
-      <p>Using three of five modules. The reporting module has not been set up.</p>
-      <h4>Concerns</h4>
+      <p>Using three of five modules. The reporting module has not been set up yet.</p>
+      <h4>Objections</h4>
       <ul>
-        <li>An eight percent price increase at renewal.</li>
-        <li>Onboarding for six new staff in December.</li>
+        <li>Concern over an eight percent price increase at renewal.</li>
+        <li>Onboarding six new staff members in January.</li>
       </ul>
       <h4>Agreed</h4>
-      <ul><li>Two training sessions in November, included in the renewal.</li></ul>
+      <ul><li>Two live training sessions included with the renewal.</li></ul>
       <h4>Next steps</h4>
       <ul class="spec-actions">
-        <li><span>Send the revised quote</span><span>Me · Thursday</span></li>
-        <li><span>Confirm the attendee list</span><span>Them · next week</span></li>
+        <li><span>Send revised multi-year quote</span><span>Me · Thursday</span></li>
+        <li><span>Confirm attendee list</span><span>Them · next week</span></li>
       </ul>
             <p class="spec-foot">Illustrative specimen · written from a fictional conversation</p>
           </article>
         </div>
         <div class="panel" role="tabpanel" id="panel-interview" aria-labelledby="tab-interview" tabindex="0">
-          <h3 class="panel-title">Interview <span>for journalists</span></h3>
-          <p class="panel-intro">Quotes with exact timestamps, the claims you need to check, and the follow-ups, without your source’s words leaving your laptop.</p>
-          <article class="specimen" aria-label="Illustrative interview">
+          <h3 class="panel-title">Interview notes <span>for journalists</span></h3>
+          <p class="panel-intro">Direct quotes with exact timestamps, claims to verify and follow-ups, without a source’s words ever leaving your laptop.</p>
+          <article class="specimen" aria-label="Illustrative interview notes">
             
       <header class="spec-head">
         <p class="spec-type">Interview notes</p>
@@ -397,17 +447,17 @@
       </ul>
       <h4>Claims to verify</h4>
       <ul>
-        <li>Completion date of the study; request the document.</li>
+        <li>Completion date of the study; request the primary document.</li>
         <li>Timing of the budget vote relative to the study.</li>
       </ul>
       <h4>Follow-ups</h4>
-      <ul><li>File a records request with the transport office.</li></ul>
+      <ul><li>File a public records request with the transport office.</li></ul>
             <p class="spec-foot">Illustrative specimen · written from a fictional conversation</p>
           </article>
         </div>
         <div class="panel" role="tabpanel" id="panel-lecture" aria-labelledby="tab-lecture" tabindex="0">
           <h3 class="panel-title">Lecture notes <span>for educators &amp; students</span></h3>
-          <p class="panel-intro">Key ideas, terms and questions to review, from a seminar, a lecture or a supervision.</p>
+          <p class="panel-intro">Key concepts, definitions, worked examples and review questions from a seminar, lecture or supervision.</p>
           <article class="specimen" aria-label="Illustrative lecture notes">
             
       <header class="spec-head">
@@ -417,14 +467,14 @@
           <div><dt>Recorded</dt><dd>74 min</dd></div>
         </dl>
       </header>
-      <h4>Key ideas</h4>
+      <h4>Key concepts</h4>
       <ul>
-        <li>Consideration is the bargained-for exchange; a promise of a gift is not enforceable as a contract.</li>
-        <li>Past consideration generally does not count.</li>
+        <li>Consideration is a bargained-for exchange; a promise of a gift is generally unenforceable.</li>
+        <li>Past consideration does not support a new promise.</li>
       </ul>
-      <h4>Terms</h4>
-      <dl class="spec-terms"><div><dt>Promissory estoppel</dt><dd>Reasonable reliance can make a promise enforceable without consideration.</dd></div></dl>
-      <h4>Questions to review</h4>
+      <h4>Definitions</h4>
+      <dl class="spec-terms"><div><dt>Promissory estoppel</dt><dd>Reasonable, detrimental reliance can make a promise enforceable even without consideration.</dd></div></dl>
+      <h4>To review</h4>
       <ul><li>How do courts treat a promise to pay for services already rendered?</li></ul>
             <p class="spec-foot">Illustrative specimen · written from a fictional conversation</p>
           </article>
@@ -432,25 +482,26 @@
       </div>
     </div>
     <div class="templates-row">
-    <div class="templates-aside reveal">
-      <h3>Or your own</h3>
-      <p>Alongside the built-in set, write templates of your own for the meetings you hold most often: intake calls, board meetings, supervision, depositions.</p>
-    </div>
-    <figure class="plate plate-templates reveal">
-      <div class="plate-frame"><div class="plate-media"><picture class="plate-picture"><img src="/waxseal-site/assets/demo/screen-templates-light-1280.webp?v=eb650df02c48" srcset="/waxseal-site/assets/demo/screen-templates-light-480.webp?v=eb650df02c48 480w, /waxseal-site/assets/demo/screen-templates-light-640.webp?v=eb650df02c48 640w, /waxseal-site/assets/demo/screen-templates-light-800.webp?v=eb650df02c48 800w, /waxseal-site/assets/demo/screen-templates-light-960.webp?v=eb650df02c48 960w, /waxseal-site/assets/demo/screen-templates-light-1280.webp?v=eb650df02c48 1280w, /waxseal-site/assets/demo/screen-templates-light-1600.webp?v=eb650df02c48 1600w, /waxseal-site/assets/demo/screen-templates-light-2000.webp?v=eb650df02c48 2000w, /waxseal-site/assets/demo/screen-templates-light-2560.webp?v=eb650df02c48 2560w" sizes="(min-width: 1320px) 900px, (min-width: 900px) 72vw, 100vw" width="2560" height="1600" alt="The template editor in Waxseal, listing the built-in templates beside a custom one being edited." loading="lazy" decoding="async"></picture></div></div>
-      <figcaption><span class="fig-num">Fig. 7</span> Templates: the built-in set, and your own.</figcaption>
-    </figure>
+      <div class="templates-aside reveal">
+        <h3>Or write your own</h3>
+        <p>Edit any built-in template or create new ones for the meetings you hold most often: client intakes, board reviews, clinical supervision, or depositions. Templates are stored locally in your encrypted library.</p>
+        <p class="aside-link"><a href="https://github.com/nearbycoder/waxseal/blob/main/docs/USER-GUIDE.md#7-profession-templates">See all 9 templates in the User Guide &rarr;</a></p>
+      </div>
+      <figure class="plate plate-templates reveal">
+        <div class="plate-frame"><div class="plate-media"><picture class="plate-picture"><source media="(prefers-color-scheme: dark)" srcset="/waxseal-site/assets/screens/templates-dark-480.webp?v=28b22de6e11d 480w, /waxseal-site/assets/screens/templates-dark-640.webp?v=28b22de6e11d 640w, /waxseal-site/assets/screens/templates-dark-800.webp?v=28b22de6e11d 800w, /waxseal-site/assets/screens/templates-dark-960.webp?v=28b22de6e11d 960w, /waxseal-site/assets/screens/templates-dark-1280.webp?v=28b22de6e11d 1280w, /waxseal-site/assets/screens/templates-dark-1600.webp?v=28b22de6e11d 1600w, /waxseal-site/assets/screens/templates-dark-1960.webp?v=28b22de6e11d 1960w" sizes="(min-width: 1320px) 900px, (min-width: 900px) 72vw, 100vw" data-dark-source><img src="/waxseal-site/assets/screens/templates-light-1280.webp?v=02c6fbf6665f" srcset="/waxseal-site/assets/screens/templates-light-480.webp?v=02c6fbf6665f 480w, /waxseal-site/assets/screens/templates-light-640.webp?v=02c6fbf6665f 640w, /waxseal-site/assets/screens/templates-light-800.webp?v=02c6fbf6665f 800w, /waxseal-site/assets/screens/templates-light-960.webp?v=02c6fbf6665f 960w, /waxseal-site/assets/screens/templates-light-1280.webp?v=02c6fbf6665f 1280w, /waxseal-site/assets/screens/templates-light-1600.webp?v=02c6fbf6665f 1600w, /waxseal-site/assets/screens/templates-light-1960.webp?v=02c6fbf6665f 1960w" sizes="(min-width: 1320px) 900px, (min-width: 900px) 72vw, 100vw" width="1960" height="1360" alt="The template editor in Waxseal, listing all nine built-in profession templates beside a customizable prompt editor." loading="lazy" decoding="async"></picture></div></div>
+        <figcaption><span class="fig-num">Fig. 8</span> Templates: nine built-in profession formats, plus your own.</figcaption>
+      </figure>
     </div>
   </div>
 </section>
 <section class="section" id="compare" aria-labelledby="compare-title">
   <div class="wrap">
     <header class="section-head reveal">
-      <p class="kicker"><span class="kicker-sect">§ 4</span><span class="kicker-label">Compared</span></p>
+      <p class="kicker"><span class="kicker-sect">§&nbsp;4</span><span class="kicker-label">Compared</span></p>
       <h2 id="compare-title">Against the <em>usual arrangement.</em></h2>
-      <p class="lede">Most AI note-takers are subscription services that process your audio on their servers. Waxseal is software you buy once and run on a computer you control.</p>
+      <p class="lede">Most AI note-takers are closed subscription services that upload your audio to someone else’s cloud. Waxseal is free, open-source software that runs on a computer you control.</p>
     </header>
-    <div class="compare-wrap reveal">
+    <div class="compare-wrap table-scroll reveal">
       <table class="compare">
         <caption class="vh">Waxseal compared with a typical cloud AI note-taker</caption>
         <thead>
@@ -458,10 +509,11 @@
         </thead>
         <tbody>
           <tr><th scope="row">Where audio is processed</th><td class="col-ws">Your computer</td><td>Vendor’s servers</td></tr>
+          <tr><th scope="row">Price &amp; license</th><td class="col-ws">Free, open source (MIT)</td><td>Monthly or yearly subscription</td></tr>
+          <tr><th scope="row">Source code</th><td class="col-ws">Public on GitHub</td><td>Closed</td></tr>
           <tr><th scope="row">Account required</th><td class="col-ws">No</td><td>Yes</td></tr>
           <tr><th scope="row">Bot joins the call</th><td class="col-ws">No</td><td>Often</td></tr>
           <tr><th scope="row">Works offline</th><td class="col-ws">Yes</td><td>No</td></tr>
-          <tr><th scope="row">Pricing</th><td class="col-ws">US$79 once</td><td>Monthly or yearly subscription</td></tr>
           <tr><th scope="row">Data retention</th><td class="col-ws">You decide; delete anytime</td><td>Vendor policy</td></tr>
           <tr><th scope="row">Platforms</th><td class="col-ws">macOS, Windows, Linux</td><td>Varies</td></tr>
         </tbody>
@@ -470,43 +522,52 @@
     <p class="table-note" id="note-compare"><span class="note-num">2</span>Subscription cloud AI note-takers as a category. Individual services differ; read their terms.</p>
   </div>
 </section>
-<section class="section section-pricing" id="pricing" aria-labelledby="pricing-title">
+<section class="section section-opensource" id="open-source" aria-labelledby="opensource-title">
   <div class="wrap">
     <header class="section-head reveal">
-      <p class="kicker"><span class="kicker-sect">§ 5</span><span class="kicker-label">Price</span></p>
-      <h2 id="pricing-title">One license. <em>Paid once.</em></h2>
+      <p class="kicker"><span class="kicker-sect">§&nbsp;5</span><span class="kicker-label">Open source</span></p>
+      <h2 id="opensource-title">Free forever. <em>Inspect every line.</em></h2>
+      <p class="lede">Privacy software shouldn’t ask you to trust a closed binary. Waxseal is published under the MIT License so anyone can verify how it works, audit every network call, and build it from source.</p>
     </header>
     <div class="pricing-grid">
       <div class="certificate reveal">
         <div class="cert-inner">
-          <p class="cert-kicker">License · Waxseal 1</p>
-          <p class="cert-price"><span class="cert-amount">US$79</span> <span class="cert-was"><s><span class="vh">regular price </span>US$99</s> <span class="cert-launch">Launch price</span></span></p>
-          <p class="cert-terms">One payment. No subscription, no renewal.</p>
+          <p class="cert-kicker">MIT License · Waxseal 1</p>
+          <p class="cert-price">
+            <span class="cert-amount">Free.</span>
+            <span class="cert-sub">Open source · No account · Forever</span>
+          </p>
+          <p class="cert-terms">No subscription, no trial clock, no license key.</p>
           <ul class="cert-list">
-            <li>Every feature, for one person</li>
-            <li>On up to three of your own computers</li>
-            <li>All 1.x updates included</li>
-            <li>Activated offline, with no account</li>
-            <li>14-day refund, no questions asked</li>
+            <li>Every feature unlocked on macOS, Windows &amp; Linux</li>
+            <li>Complete Rust source code public on GitHub</li>
+            <li>SHA-256 verified releases and model weights</li>
+            <li>Ed25519-signed update manifest you can verify or disable</li>
+            <li>Built on whisper.cpp, llama.cpp, SQLite &amp; Rune</li>
           </ul>
-          <a class="btn btn-wax btn-lg btn-block" href="/waxseal-site/buy/">Buy Waxseal — US$79</a>
-          <p class="cert-fine">Checkout runs on this site. Payment is processed by Stripe.</p>
+          <a class="btn btn-wax btn-lg btn-block" href="#download"><svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 4v14M6 12l6 6 6-6M5 21h14"/></svg><span>Download Waxseal</span></a>
+          <p class="cert-fine"><a href="https://github.com/nearbycoder/waxseal/blob/main/LICENSE">Read the MIT License</a> · <a href="https://github.com/nearbycoder/waxseal">Browse source on GitHub</a></p>
           <div class="cert-seal"><img class="seal" src="/waxseal-site/assets/brand/waxseal-mark.svg" width="96" height="96" alt="" decoding="async"></div>
         </div>
       </div>
       <div class="pricing-side">
         <div class="pricing-block">
-          <h3>Try it first</h3>
-          <p>The trial lasts 14 days, includes every feature and asks for no card. After the trial your library stays readable and exportable; recording needs a license.</p>
-          <a class="btn btn-line" href="#download"><svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 4v14M6 12l6 6 6-6M5 21h14"/></svg>Download the trial</a>
+          <h3>Inspect every line</h3>
+          <p>Read the audio capture pipeline, the XChaCha20-Poly1305 encrypted vault, and the exact model URLs in the public repository.</p>
+          <p class="block-links"><a href="https://github.com/nearbycoder/waxseal">GitHub repository</a> · <a href="https://github.com/nearbycoder/waxseal/blob/main/ARCHITECTURE.md">Architecture</a> · <a href="https://github.com/nearbycoder/waxseal/blob/main/PRIVACY.md">PRIVACY.md</a></p>
         </div>
         <div class="pricing-block">
-          <h3>Refunds</h3>
-          <p>If Waxseal isn’t right for you, reply to your receipt within 14 days for a full refund. No questions asked. <a href="/waxseal-site/refund/">Refund policy</a></p>
+          <h3>Build it yourself</h3>
+          <p>Prefer compiling your own binary? Waxseal builds from a fresh clone with standard Rust and CMake toolchains on macOS, Windows and Linux.</p>
+          <pre class="mini-code"><code>git clone https://github.com/nearbycoder/waxseal.git
+cd waxseal
+cargo build --release -p waxseal</code></pre>
+          <p><a href="https://github.com/nearbycoder/waxseal/blob/main/docs/BUILDING.md">Complete build guide for macOS, Windows &amp; Linux &rarr;</a></p>
         </div>
         <div class="pricing-block">
-          <h3>Lost your key?</h3>
-          <p><a href="/waxseal-site/recover/">Recover your license</a> with the email address you bought it with.</p>
+          <h3>Documentation &amp; contributions</h3>
+          <p>Full setup instructions, troubleshooting guides and contribution guidelines live right alongside the code.</p>
+          <p class="block-links"><a href="https://github.com/nearbycoder/waxseal/blob/main/docs/USER-GUIDE.md">User guide</a> · <a href="https://github.com/nearbycoder/waxseal/blob/main/docs/TROUBLESHOOTING.md">Troubleshooting</a> · <a href="https://github.com/nearbycoder/waxseal/blob/main/CONTRIBUTING.md">Contributing</a></p>
         </div>
       </div>
     </div>
@@ -516,65 +577,49 @@
   <div class="wrap">
     <div class="faq-layout">
       <header class="section-head reveal">
-        <p class="kicker"><span class="kicker-sect">§ 6</span><span class="kicker-label">Questions</span></p>
+        <p class="kicker"><span class="kicker-sect">§&nbsp;6</span><span class="kicker-label">Questions</span></p>
         <h2 id="faq-title">Questions, <em>answered plainly.</em></h2>
       </header>
       <div class="faq">
         <details class="faq-item">
+          <summary><span class="faq-q">Is Waxseal really free and open source?</span><span class="faq-mark" aria-hidden="true"></span></summary>
+          <div class="faq-a"><p>Yes. Waxseal is released under the <a href="https://github.com/nearbycoder/waxseal/blob/main/LICENSE">MIT License</a> with every feature unlocked — no account, no trial timer, no watermark and no paywall. You can inspect the code, compile it yourself or modify it freely.</p></div>
+        </details>
+        <details class="faq-item">
           <summary><span class="faq-q">Does anything leave my computer?</span><span class="faq-mark" aria-hidden="true"></span></summary>
-          <div class="faq-a"><p>No audio, transcript or note ever does. The app makes two kinds of network request: a one-time download of its speech and language models from Hugging Face, each file checked against a SHA-256 checksum, and an update check, a request for a small static file on this website, which you can switch off. There is no account, no telemetry and no cloud service.</p></div>
+          <div class="faq-a"><p>No audio, transcript or note ever does. The app makes two kinds of network request: a one-time download of its speech and language models from Hugging Face, each verified against a hard-coded SHA-256 checksum, and an optional update check for a small signed JSON file on this site (which you can switch off in Settings). There is no account, no telemetry and no cloud service.</p></div>
         </details>
         <details class="faq-item">
           <summary><span class="faq-q">Does a bot join my meetings?</span><span class="faq-mark" aria-hidden="true"></span></summary>
-          <div class="faq-a"><p>No. Waxseal records on your computer, from your microphone and the computer’s own audio, so nothing appears in the call’s list of participants. It also means telling the other side you are recording is up to you.</p></div>
+          <div class="faq-a"><p>No. Waxseal captures your microphone and system audio locally on your computer, so nothing appears in the call’s participant list. Because no bot announces itself, telling the other participants you are recording is up to you.</p></div>
         </details>
         <details class="faq-item">
           <summary><span class="faq-q">Do I need to tell people I’m recording?</span><span class="faq-mark" aria-hidden="true"></span></summary>
-          <div class="faq-a"><p>Often, yes, and it is good practice everywhere. Some places require the consent of one party to a conversation, others the consent of everyone in it. Waxseal reminds you before each recording, and our <a href="/waxseal-site/consent/">recording-consent guide</a> explains the rules in plain language. It is not legal advice.</p></div>
+          <div class="faq-a"><p>Often yes, and it is good practice everywhere. Some jurisdictions require one party’s consent; others require everyone’s. Waxseal shows a consent reminder before each recording, and our <a href="/waxseal-site/consent/">recording-consent guide</a> summarizes the common rules in plain language (not legal advice).</p></div>
         </details>
         <details class="faq-item">
           <summary><span class="faq-q">Is Waxseal HIPAA- or GDPR-compliant?</span><span class="faq-mark" aria-hidden="true"></span></summary>
-          <div class="faq-a"><p>Compliance depends on how an organization handles information as a whole, so we don’t claim it for a piece of software. What we can state exactly: audio, transcripts and notes are processed and stored only on your computer, encrypted at rest, and the app has no account and sends no telemetry. Your compliance officer or counsel can judge how that fits your obligations.</p></div>
+          <div class="faq-a"><p>Compliance depends on an organization’s overall policies and safeguards, so we never claim certification for software alone. What we state plainly — and what you can verify in the source code — is that audio, transcripts and notes are processed and stored strictly on your computer, encrypted at rest with XChaCha20-Poly1305, with no account and zero telemetry. Your compliance officer or counsel can evaluate how that fits your obligations.</p></div>
         </details>
         <details class="faq-item">
-          <summary><span class="faq-q">What does it need to run?</span><span class="faq-mark" aria-hidden="true"></span></summary>
-          <div class="faq-a"><p>macOS 14.2 or later on Apple silicon or Intel; Windows 10 or 11 on x64; or 64-bit Linux with PipeWire or PulseAudio. On a PC the processor needs AVX2, which most have had since about 2015. On the Mac, Waxseal uses the GPU (Metal); on Windows and Linux the current build runs on the CPU, and GPU support (Vulkan) is coming. 8 GB of memory is enough for the smaller models; 16 GB or more lets it use the larger, more accurate ones.</p></div>
+          <summary><span class="faq-q">What hardware does it need?</span><span class="faq-mark" aria-hidden="true"></span></summary>
+          <div class="faq-a"><p>macOS 14.2 or later (Apple silicon or Intel), Windows 10 or 11 (x64), or 64-bit Linux with PipeWire or PulseAudio. PC processors need AVX2 (standard since roughly 2015). On macOS, Waxseal accelerates speech and note generation with Metal; official Windows and Linux builds currently run on the CPU (you can compile with Vulkan GPU support from source — see <a href="https://github.com/nearbycoder/waxseal/blob/main/docs/BUILDING.md">BUILDING.md</a>). 8&nbsp;GB of RAM fits the fast models; 16&nbsp;GB or more lets you run the larger, higher-accuracy models.</p></div>
         </details>
         <details class="faq-item">
           <summary><span class="faq-q">Which languages does it transcribe?</span><span class="faq-mark" aria-hidden="true"></span></summary>
-          <div class="faq-a"><p>About 99, with automatic language detection. A custom vocabulary helps with names, places and specialist terms.</p></div>
+          <div class="faq-a"><p>Roughly 99 languages via Whisper, with automatic language detection. You can also add a custom vocabulary in Settings to improve spelling for proper names, client matters and technical terms.</p></div>
         </details>
         <details class="faq-item">
           <summary><span class="faq-q">How long can a meeting be?</span><span class="faq-mark" aria-hidden="true"></span></summary>
-          <div class="faq-a"><p>Long meetings are summarized in sections and then combined, so a three-hour deposition fits.</p></div>
+          <div class="faq-a"><p>Long recordings are summarized in sections and combined into a single structured note, so a three-hour deposition or seminar fits cleanly.</p></div>
         </details>
         <details class="faq-item">
           <summary><span class="faq-q">Is it built with Electron?</span><span class="faq-mark" aria-hidden="true"></span></summary>
-          <div class="faq-a"><p>No. Waxseal is a native application written in Rust, with Rune, a GPU-rendered interface framework. The download is well under 100&nbsp;MB, plus the speech and notes models it fetches once, at setup.</p></div>
+          <div class="faq-a"><p>No. Waxseal is a native Rust application built with Rune, a GPU-rendered UI toolkit. Installers are roughly 14–55&nbsp;MB, plus the speech and note models downloaded once during setup.</p></div>
         </details>
         <details class="faq-item">
-          <summary><span class="faq-q">What happens when the trial ends?</span><span class="faq-mark" aria-hidden="true"></span></summary>
-          <div class="faq-a"><p>Your library stays readable: you can open, search and export every meeting. Recording new meetings needs a license.</p></div>
-        </details>
-        <details class="faq-item">
-          <summary><span class="faq-q">How many computers can I use it on?</span><span class="faq-mark" aria-hidden="true"></span></summary>
-          <div class="faq-a"><p>One license covers one person on up to three of their own computers. Activation happens offline, so nothing is counted on a server; we rely on your honesty.</p></div>
-        </details>
-        <details class="faq-item">
-          <summary><span class="faq-q">Are updates included?</span><span class="faq-mark" aria-hidden="true"></span></summary>
-          <div class="faq-a"><p>Every 1.x update is included. A future major version, if there is one, may be sold separately.</p></div>
-        </details>
-        <details class="faq-item">
-          <summary><span class="faq-q">I’ve lost my license key.</span><span class="faq-mark" aria-hidden="true"></span></summary>
-          <div class="faq-a"><p>Enter the email you bought it with on the <a href="/waxseal-site/recover/">recovery page</a> and we’ll send it again.</p></div>
-        </details>
-        <details class="faq-item">
-          <summary><span class="faq-q">Can I get a refund?</span><span class="faq-mark" aria-hidden="true"></span></summary>
-          <div class="faq-a"><p>Yes, within 14 days of purchase, no questions asked. Reply to your email receipt to ask. The <a href="/waxseal-site/refund/">refund policy</a> has the details.</p></div>
-        </details>
-        <details class="faq-item">
-          <summary><span class="faq-q">Why does my computer warn me when I open it?</span><span class="faq-mark" aria-hidden="true"></span></summary>
-          <div class="faq-a"><p>Early builds are unsigned pre-releases, so macOS and Windows warn you the first time you open them. The <a href="#unsigned">download section</a> explains exactly how to proceed.</p></div>
+          <summary><span class="faq-q">Why does macOS or Windows warn me on first launch?</span><span class="faq-mark" aria-hidden="true"></span></summary>
+          <div class="faq-a"><p>Official open-source builds are currently unsigned, so macOS Gatekeeper and Windows SmartScreen display a first-run warning. This is expected and does not mean the download is corrupted — you can verify every binary against <a href="https://github.com/nearbycoder/waxseal/releases/latest/download/SHA256SUMS">SHA256SUMS</a>, or follow the step-by-step instructions in the <a href="#unsigned">download section below</a>.</p></div>
         </details>
       </div>
     </div>
@@ -583,113 +628,127 @@
 <section class="section section-download" id="download" aria-labelledby="download-title">
   <div class="wrap">
     <header class="section-head reveal">
-      <p class="kicker"><span class="kicker-sect">§ 7</span><span class="kicker-label">Download</span></p>
+      <p class="kicker"><span class="kicker-sect">§&nbsp;7</span><span class="kicker-label">Download</span></p>
       <h2 id="download-title">Download <em>Waxseal.</em></h2>
-      <p class="lede">Version <span class="tnum">1.0.0-beta.1</span>, a pre-release. The trial is 14 days, every feature, no card.</p>
+      <p class="lede">Version <span class="tnum">1.0.0</span> — free and open source under the MIT License. Every feature included, no account required.</p>
     </header>
     <div class="dl-primary">
       <div class="dl-os" data-os-panel="macos">
         <p class="dl-detected">For your Mac</p>
-        <a class="btn btn-wax btn-lg" href="https://github.com/nearbycoder/waxseal-site/releases/download/v1.0.0-beta.1/Waxseal-1.0.0-beta.1-macos-universal.dmg"><svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 4v14M6 12l6 6 6-6M5 21h14"/></svg>Download for macOS</a>
-        <p class="dl-meta">Universal disk image (.dmg) · 51 MB · Apple silicon and Intel</p>
+        <div class="dl-cta-row">
+          <a class="btn btn-wax btn-lg" href="https://github.com/nearbycoder/waxseal/releases/latest/download/Waxseal-macos-universal.dmg"><svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 4v14M6 12l6 6 6-6M5 21h14"/></svg><span>Download for macOS</span></a>
+          <a class="btn btn-line btn-lg" href="https://github.com/nearbycoder/waxseal"><svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path fill="currentColor" stroke="none" d="M12 2.2A9.8 9.8 0 0 0 8.9 21.3c.49.09.67-.21.67-.47v-1.66c-2.73.59-3.3-1.31-3.3-1.31-.45-1.14-1.09-1.44-1.09-1.44-.89-.61.07-.6.07-.6.99.07 1.51 1.01 1.51 1.01.87 1.5 2.3 1.07 2.86.82.09-.64.34-1.07.62-1.31-2.18-.25-4.47-1.09-4.47-4.85 0-1.07.38-1.95 1.01-2.64-.1-.25-.44-1.25.1-2.6 0 0 .83-.26 2.71 1.01a9.4 9.4 0 0 1 4.94 0c1.88-1.27 2.71-1.01 2.71-1.01.54 1.35.2 2.35.1 2.6.63.69 1.01 1.57 1.01 2.64 0 3.77-2.29 4.6-4.48 4.84.35.31.67.91.67 1.84v2.73c0 .26.18.57.68.47A9.8 9.8 0 0 0 12 2.2Z"/></svg><span>View source</span></a>
+        </div>
+        <p class="dl-meta">Waxseal <span class="tnum">1.0.0</span> · Universal disk image (.dmg) · 51 MB · macOS 14.2+, Apple silicon &amp; Intel</p>
         
-        <p class="dl-others">Other platforms: <a href="#dl-windows">Windows</a> · <a href="#dl-linux">Linux</a> · <a href="#all-downloads">all downloads</a></p>
+        <p class="dl-others">Other platforms: <a href="#dl-windows">Windows</a> · <a href="#dl-linux">Linux</a> · <a href="#all-downloads">all downloads</a> · <a href="https://github.com/nearbycoder/waxseal/releases/latest/download/SHA256SUMS">SHA256SUMS</a></p>
       </div>
       <div class="dl-os" data-os-panel="windows">
         <p class="dl-detected">For your Windows PC</p>
-        <a class="btn btn-wax btn-lg" href="https://github.com/nearbycoder/waxseal-site/releases/download/v1.0.0-beta.1/Waxseal-1.0.0-beta.1-windows-x64-setup.exe"><svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 4v14M6 12l6 6 6-6M5 21h14"/></svg>Download for Windows</a>
-        <p class="dl-meta">Installer (.exe) · 14 MB · Windows 10 and 11, x64</p>
-        <p class="dl-alt">Or the <a href="https://github.com/nearbycoder/waxseal-site/releases/download/v1.0.0-beta.1/Waxseal-1.0.0-beta.1-windows-x64-portable.zip">portable (.zip)</a>: no installer; unzip and run.</p>
-        <p class="dl-others">Other platforms: <a href="#dl-macos">macOS</a> · <a href="#dl-linux">Linux</a> · <a href="#all-downloads">all downloads</a></p>
+        <div class="dl-cta-row">
+          <a class="btn btn-wax btn-lg" href="https://github.com/nearbycoder/waxseal/releases/latest/download/Waxseal-windows-x64-setup.exe"><svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 4v14M6 12l6 6 6-6M5 21h14"/></svg><span>Download for Windows</span></a>
+          <a class="btn btn-line btn-lg" href="https://github.com/nearbycoder/waxseal"><svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path fill="currentColor" stroke="none" d="M12 2.2A9.8 9.8 0 0 0 8.9 21.3c.49.09.67-.21.67-.47v-1.66c-2.73.59-3.3-1.31-3.3-1.31-.45-1.14-1.09-1.44-1.09-1.44-.89-.61.07-.6.07-.6.99.07 1.51 1.01 1.51 1.01.87 1.5 2.3 1.07 2.86.82.09-.64.34-1.07.62-1.31-2.18-.25-4.47-1.09-4.47-4.85 0-1.07.38-1.95 1.01-2.64-.1-.25-.44-1.25.1-2.6 0 0 .83-.26 2.71 1.01a9.4 9.4 0 0 1 4.94 0c1.88-1.27 2.71-1.01 2.71-1.01.54 1.35.2 2.35.1 2.6.63.69 1.01 1.57 1.01 2.64 0 3.77-2.29 4.6-4.48 4.84.35.31.67.91.67 1.84v2.73c0 .26.18.57.68.47A9.8 9.8 0 0 0 12 2.2Z"/></svg><span>View source</span></a>
+        </div>
+        <p class="dl-meta">Waxseal <span class="tnum">1.0.0</span> · Installer (.exe) · 13 MB · Windows 10 &amp; 11, x64</p>
+        <p class="dl-alt">Or download the <a href="https://github.com/nearbycoder/waxseal/releases/latest/download/Waxseal-windows-x64-portable.zip">Portable (.zip)</a> (22 MB) — No installer; unzip and run.</p>
+        <p class="dl-others">Other platforms: <a href="#dl-macos">macOS</a> · <a href="#dl-linux">Linux</a> · <a href="#all-downloads">all downloads</a> · <a href="https://github.com/nearbycoder/waxseal/releases/latest/download/SHA256SUMS">SHA256SUMS</a></p>
       </div>
       <div class="dl-os" data-os-panel="linux">
         <p class="dl-detected">For your Linux computer</p>
-        <a class="btn btn-wax btn-lg" href="https://github.com/nearbycoder/waxseal-site/releases/download/v1.0.0-beta.1/Waxseal-1.0.0-beta.1-linux-x86_64.AppImage"><svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 4v14M6 12l6 6 6-6M5 21h14"/></svg>Download for Linux</a>
-        <p class="dl-meta">AppImage (.AppImage) · 25 MB · Most distributions, x86-64</p>
-        <p class="dl-alt">Or the <a href="https://github.com/nearbycoder/waxseal-site/releases/download/v1.0.0-beta.1/waxseal_1.0.0-beta.1_amd64.deb">debian package (.deb)</a>: debian, Ubuntu and derivatives, x86-64.</p>
-        <p class="dl-others">Other platforms: <a href="#dl-macos">macOS</a> · <a href="#dl-windows">Windows</a> · <a href="#all-downloads">all downloads</a></p>
+        <div class="dl-cta-row">
+          <a class="btn btn-wax btn-lg" href="https://github.com/nearbycoder/waxseal/releases/latest/download/Waxseal-linux-x86_64.AppImage"><svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 4v14M6 12l6 6 6-6M5 21h14"/></svg><span>Download for Linux</span></a>
+          <a class="btn btn-line btn-lg" href="https://github.com/nearbycoder/waxseal"><svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path fill="currentColor" stroke="none" d="M12 2.2A9.8 9.8 0 0 0 8.9 21.3c.49.09.67-.21.67-.47v-1.66c-2.73.59-3.3-1.31-3.3-1.31-.45-1.14-1.09-1.44-1.09-1.44-.89-.61.07-.6.07-.6.99.07 1.51 1.01 1.51 1.01.87 1.5 2.3 1.07 2.86.82.09-.64.34-1.07.62-1.31-2.18-.25-4.47-1.09-4.47-4.85 0-1.07.38-1.95 1.01-2.64-.1-.25-.44-1.25.1-2.6 0 0 .83-.26 2.71 1.01a9.4 9.4 0 0 1 4.94 0c1.88-1.27 2.71-1.01 2.71-1.01.54 1.35.2 2.35.1 2.6.63.69 1.01 1.57 1.01 2.64 0 3.77-2.29 4.6-4.48 4.84.35.31.67.91.67 1.84v2.73c0 .26.18.57.68.47A9.8 9.8 0 0 0 12 2.2Z"/></svg><span>View source</span></a>
+        </div>
+        <p class="dl-meta">Waxseal <span class="tnum">1.0.0</span> · AppImage (.AppImage) · 25 MB · Most distributions, x86-64</p>
+        <p class="dl-alt">Or download the <a href="https://github.com/nearbycoder/waxseal/releases/latest/download/waxseal-linux-amd64.deb">Debian package (.deb)</a> (17 MB) — Debian, Ubuntu &amp; derivatives, x86-64.</p>
+        <p class="dl-others">Other platforms: <a href="#dl-macos">macOS</a> · <a href="#dl-windows">Windows</a> · <a href="#all-downloads">all downloads</a> · <a href="https://github.com/nearbycoder/waxseal/releases/latest/download/SHA256SUMS">SHA256SUMS</a></p>
       </div>
       <div class="dl-os" data-os-panel="other">
-        <p class="dl-detected">Desktop only</p>
-        <p class="dl-other">Waxseal runs on macOS, Windows and Linux. Choose your platform below.</p>
+        <p class="dl-detected">Desktop application</p>
+        <p class="dl-other">Waxseal runs natively on macOS, Windows and Linux. Choose your platform below, or <a href="https://github.com/nearbycoder/waxseal">browse the source on GitHub</a>.</p>
       </div>
     </div>
     <div class="dl-table-wrap" id="all-downloads">
       <table class="dl-table">
-        <caption>All downloads <span class="tnum">1.0.0-beta.1</span></caption>
+        <caption>All downloads · Version <span class="tnum">1.0.0</span></caption>
         <thead><tr><th scope="col">Platform</th><th scope="col">Package</th><th scope="col">File</th></tr></thead>
         <tbody id="dl-macos">
           <tr>
             <th scope="rowgroup" rowspan="1">macOS</th>
-            <td>Universal disk image<span class="dl-detail">Apple silicon and Intel · 51 MB</span></td>
-            <td><a class="dl-file" href="https://github.com/nearbycoder/waxseal-site/releases/download/v1.0.0-beta.1/Waxseal-1.0.0-beta.1-macos-universal.dmg">Waxseal-1.0.0-beta.1-macos-universal.dmg</a></td>
+            <td>Universal disk image<span class="dl-detail">macOS 14.2+, Apple silicon &amp; Intel · 51 MB</span></td>
+            <td><a class="dl-file" href="https://github.com/nearbycoder/waxseal/releases/latest/download/Waxseal-macos-universal.dmg">Waxseal-macos-universal.dmg</a></td>
           </tr>
         </tbody>
         <tbody id="dl-windows">
           <tr>
             <th scope="rowgroup" rowspan="2">Windows</th>
-            <td>Installer<span class="dl-detail">Windows 10 and 11, x64 · 14 MB</span></td>
-            <td><a class="dl-file" href="https://github.com/nearbycoder/waxseal-site/releases/download/v1.0.0-beta.1/Waxseal-1.0.0-beta.1-windows-x64-setup.exe">Waxseal-1.0.0-beta.1-windows-x64-setup.exe</a></td>
+            <td>Installer<span class="dl-detail">Windows 10 &amp; 11, x64 · 13 MB</span></td>
+            <td><a class="dl-file" href="https://github.com/nearbycoder/waxseal/releases/latest/download/Waxseal-windows-x64-setup.exe">Waxseal-windows-x64-setup.exe</a></td>
           </tr>
           <tr>
             
             <td>Portable<span class="dl-detail">No installer; unzip and run · 22 MB</span></td>
-            <td><a class="dl-file" href="https://github.com/nearbycoder/waxseal-site/releases/download/v1.0.0-beta.1/Waxseal-1.0.0-beta.1-windows-x64-portable.zip">Waxseal-1.0.0-beta.1-windows-x64-portable.zip</a></td>
+            <td><a class="dl-file" href="https://github.com/nearbycoder/waxseal/releases/latest/download/Waxseal-windows-x64-portable.zip">Waxseal-windows-x64-portable.zip</a></td>
           </tr>
         </tbody>
         <tbody id="dl-linux">
           <tr>
             <th scope="rowgroup" rowspan="2">Linux</th>
             <td>AppImage<span class="dl-detail">Most distributions, x86-64 · 25 MB</span></td>
-            <td><a class="dl-file" href="https://github.com/nearbycoder/waxseal-site/releases/download/v1.0.0-beta.1/Waxseal-1.0.0-beta.1-linux-x86_64.AppImage">Waxseal-1.0.0-beta.1-linux-x86_64.AppImage</a></td>
+            <td><a class="dl-file" href="https://github.com/nearbycoder/waxseal/releases/latest/download/Waxseal-linux-x86_64.AppImage">Waxseal-linux-x86_64.AppImage</a></td>
           </tr>
           <tr>
             
-            <td>Debian package<span class="dl-detail">Debian, Ubuntu and derivatives, x86-64 · 17 MB</span></td>
-            <td><a class="dl-file" href="https://github.com/nearbycoder/waxseal-site/releases/download/v1.0.0-beta.1/waxseal_1.0.0-beta.1_amd64.deb">waxseal_1.0.0-beta.1_amd64.deb</a></td>
+            <td>Debian package<span class="dl-detail">Debian, Ubuntu &amp; derivatives, x86-64 · 17 MB</span></td>
+            <td><a class="dl-file" href="https://github.com/nearbycoder/waxseal/releases/latest/download/waxseal-linux-amd64.deb">waxseal-linux-amd64.deb</a></td>
           </tr>
         </tbody>
       </table>
     </div>
-    <p class="dl-links"><a href="https://github.com/nearbycoder/waxseal-site/releases/tag/v1.0.0-beta.1">Release notes and files on GitHub</a><span aria-hidden="true"> · </span><a href="/waxseal-site/changelog/">Changelog</a></p>
+    <p class="dl-links">
+      <a href="https://github.com/nearbycoder/waxseal/releases/latest/download/SHA256SUMS">SHA256SUMS checksums</a><span aria-hidden="true"> · </span>
+      <a href="https://github.com/nearbycoder/waxseal/releases/tag/v1.0.0">Release notes on GitHub</a><span aria-hidden="true"> · </span>
+      <a href="/waxseal-site/changelog/">Changelog</a><span aria-hidden="true"> · </span>
+      <a href="https://github.com/nearbycoder/waxseal/blob/main/docs/BUILDING.md">Build from source</a>
+    </p>
 
     <div class="reqs">
       <h3 class="reqs-title">System requirements</h3>
       <dl class="reqs-grid">
-        <div><dt>macOS</dt><dd>macOS 14.2 or later</dd><dd>Apple silicon or Intel</dd><dd>GPU acceleration with Metal</dd></div>
-        <div><dt>Windows</dt><dd>Windows 10 or 11</dd><dd>64-bit (x64) with AVX2</dd><dd>Runs on the CPU (GPU support is coming)</dd></div>
-        <div><dt>Linux</dt><dd>64-bit (x86-64) with AVX2</dd><dd>PipeWire or PulseAudio</dd><dd>Runs on the CPU (GPU support is coming)</dd></div>
+        <div><dt>macOS</dt><dd>macOS 14.2 Sonoma or later</dd><dd>Apple silicon (M1+) or Intel</dd><dd>GPU acceleration via Metal</dd></div>
+        <div><dt>Windows</dt><dd>Windows 10 or 11 (64-bit x64)</dd><dd>CPU with AVX2 (most PCs since 2015)</dd><dd>CPU engine (build with Vulkan for GPU)</dd></div>
+        <div><dt>Linux</dt><dd>64-bit x86-64 with AVX2</dd><dd>PipeWire or PulseAudio</dd><dd>CPU engine (build with Vulkan for GPU)</dd></div>
       </dl>
-      <p class="reqs-note">15 to 55&nbsp;MB to download, depending on the system, plus a one-time model download on first run.</p>
+      <p class="reqs-note">8&nbsp;GB RAM minimum (16&nbsp;GB+ recommended for larger models). App download is ~14–55&nbsp;MB, plus a one-time on-device model download (~1.2–4.2&nbsp;GB) on first run.</p>
     </div>
 
     <div class="notice" id="unsigned">
-      <p class="notice-label">Notice</p>
-      <h3>Early builds are unsigned pre-releases</h3>
-      <p>macOS and Windows warn you the first time you open unsigned software. This is expected. Here is exactly how to proceed.</p>
+      <p class="notice-label">First launch</p>
+      <h3>Unsigned open-source builds</h3>
+      <p>Official GitHub Release builds are currently unsigned, so macOS Gatekeeper and Windows SmartScreen warn you the first time you open them. Verify your download against <a href="https://github.com/nearbycoder/waxseal/releases/latest/download/SHA256SUMS">SHA256SUMS</a>, then follow these steps:</p>
       <div class="notice-grid">
         <div>
           <h4>macOS</h4>
           <ol>
-            <li>Open the disk image and drag Waxseal into Applications.</li>
-            <li>In Applications, Control-click Waxseal, choose <b>Open</b>, then click <b>Open</b> again.</li>
-            <li>If macOS offers only <b>Done</b> or <b>Move to Trash</b> (macOS 15 and later), open <b>System Settings → Privacy &amp; Security</b>, scroll to Security, click <b>Open Anyway</b> beside the Waxseal message, and confirm.</li>
+            <li>Open the disk image and drag <b>Waxseal</b> into <b>Applications</b>.</li>
+            <li>In Applications, Control-click <b>Waxseal</b>, choose <b>Open</b>, then click <b>Open</b> again.</li>
+            <li>On macOS 15+, if macOS shows only <b>Done</b> or <b>Move to Trash</b>, open <b>System Settings → Privacy &amp; Security</b>, scroll to Security, click <b>Open Anyway</b> beside Waxseal, and confirm.</li>
           </ol>
         </div>
         <div>
           <h4>Windows</h4>
           <ol>
-            <li>Run the installer, or unzip the portable build and run Waxseal.</li>
+            <li>Run the installer, or unzip the portable archive and run <code>waxseal.exe</code>.</li>
             <li>If SmartScreen says “Windows protected your PC”, click <b>More info</b>, then <b>Run anyway</b>.</li>
           </ol>
         </div>
         <div>
           <h4>Linux</h4>
-          <p>Make the AppImage executable, then run it:</p>
-          <pre><code>chmod +x Waxseal-1.0.0-beta.1-linux-x86_64.AppImage
-./Waxseal-1.0.0-beta.1-linux-x86_64.AppImage</code></pre>
+          <p>Make the AppImage executable and run it:</p>
+          <pre><code>chmod +x Waxseal-linux-x86_64.AppImage
+./Waxseal-linux-x86_64.AppImage</code></pre>
           <p>Or install the package on Debian or Ubuntu:</p>
-          <pre><code>sudo apt install ./waxseal_1.0.0-beta.1_amd64.deb</code></pre>
+          <pre><code>sudo apt install ./waxseal-linux-amd64.deb</code></pre>
         </div>
       </div>
     </div>
@@ -702,40 +761,42 @@
       <div class="footer-brand">
         <a class="brand brand-lg" href="/waxseal-site/"><img class="brand-mark" src="/waxseal-site/assets/brand/waxseal-mark.svg" width="44" height="44" alt="" decoding="async"><span class="brand-name">Waxseal</span></a>
         <p class="footer-tagline">Meeting notes, <em>sealed.</em></p>
-        <p class="footer-note">A private meeting recorder and note-taker for macOS, Windows and Linux. Everything runs on your own computer.</p>
+        <p class="footer-note">Free, open-source private meeting recorder and note-taker for macOS, Windows and Linux. Everything runs on your own computer.</p>
       </div>
       <nav class="footer-col" aria-label="Product">
         <h2 class="footer-head">Product</h2>
         <ul>
           <li><a href="/waxseal-site/#features">Features</a></li>
           <li><a href="/waxseal-site/#privacy">Privacy</a></li>
-          <li><a href="/waxseal-site/#pricing">Pricing</a></li>
+          <li><a href="/waxseal-site/#professions">Professions</a></li>
           <li><a href="/waxseal-site/#download">Download</a></li>
           <li><a href="/waxseal-site/changelog/">Changelog</a></li>
         </ul>
       </nav>
-      <nav class="footer-col" aria-label="Help">
-        <h2 class="footer-head">Help</h2>
+      <nav class="footer-col" aria-label="Open source">
+        <h2 class="footer-head">Open source</h2>
         <ul>
-          <li><a href="/waxseal-site/recover/">Recover a license</a></li>
-          <li><a href="/waxseal-site/consent/">Recording-consent guide</a></li>
-          <li><a href="/waxseal-site/#faq">Questions</a></li>
-          <li><a href="https://github.com/nearbycoder/waxseal-site/releases/tag/v1.0.0-beta.1">Releases on GitHub</a></li>
+          <li><a href="https://github.com/nearbycoder/waxseal">Source code on GitHub</a></li>
+          <li><a href="https://github.com/nearbycoder/waxseal/blob/main/docs/USER-GUIDE.md">User guide</a></li>
+          <li><a href="https://github.com/nearbycoder/waxseal/blob/main/docs/BUILDING.md">Build from source</a></li>
+          <li><a href="https://github.com/nearbycoder/waxseal/blob/main/ARCHITECTURE.md">Architecture</a></li>
+          <li><a href="https://github.com/nearbycoder/waxseal/releases/tag/v1.0.0">Releases &amp; checksums</a></li>
         </ul>
       </nav>
-      <nav class="footer-col" aria-label="Legal">
-        <h2 class="footer-head">Legal</h2>
+      <nav class="footer-col" aria-label="Trust and legal">
+        <h2 class="footer-head">Trust &amp; legal</h2>
         <ul>
           <li><a href="/waxseal-site/privacy/">Privacy policy</a></li>
-          <li><a href="/waxseal-site/terms/">Terms of sale &amp; EULA</a></li>
-          <li><a href="/waxseal-site/refund/">Refund policy</a></li>
-          <li><a href="/waxseal-site/notices/">Open-source notices</a></li>
+          <li><a href="/waxseal-site/consent/">Recording-consent guide</a></li>
+          <li><a href="/waxseal-site/notices/">Third-party notices</a></li>
+          <li><a href="https://github.com/nearbycoder/waxseal/blob/main/LICENSE">MIT License</a></li>
+          <li><a href="https://github.com/nearbycoder/waxseal/issues">Report an issue</a></li>
         </ul>
       </nav>
     </div>
     <div class="colophon">
-      <p><span class="colophon-head">Colophon.</span> Set in Newsreader, Inter and IBM Plex Mono, served from this site. No analytics, no tracking and no cookies here, except on the checkout page, where Stripe’s script handles payment and fraud prevention.</p>
-      <p class="colophon-meta"><span>© 2026 Waxseal</span><span>Version 1.0.0-beta.1 (pre-release)</span></p>
+      <p><span class="colophon-head">Colophon.</span> Set in Newsreader, Inter and IBM Plex Mono, self-hosted from this site. Zero analytics, zero cookies and zero third-party scripts anywhere. Released under the MIT License.</p>
+      <p class="colophon-meta"><span>MIT License · Waxseal</span><span>Version 1.0.0</span></p>
     </div>
   </div>
 </footer>

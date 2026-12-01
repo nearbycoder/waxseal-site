@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-EU/op6EQhIB2wk4SUJtKts6W4pVziDEJjmhsxQR1Quc='; style-src 'self'; img-src 'self' data:; font-src 'self'; media-src 'self'; connect-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-7bfVW5eCgIUGbvctHDT/uZhylT9AKmnRgdjBFk+xC4Y='; style-src 'self'; img-src 'self' data:; font-src 'self'; media-src 'self'; connect-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'">
 <title>Changelog · Waxseal</title>
-<script>(function(){var d=document.documentElement;d.classList.add('js');try{var t=localStorage.getItem('waxseal-theme');if(t==='light'||t==='dark')d.setAttribute('data-theme',t)}catch(e){}var n=navigator,u=n.userAgent,p=(n.userAgentData&&n.userAgentData.platform)||n.platform||'',o='other';if(/Android|iPhone|iPad|iPod/i.test(u)||(/Mac/.test(p)&&n.maxTouchPoints>1))o='mobile';else if(/Mac/i.test(p))o='macos';else if(/Win/i.test(p))o='windows';else if(/Linux|X11/i.test(p)&&!/CrOS/.test(u))o='linux';d.setAttribute('data-os',o);var pi=/[?&]payment_intent=/.test(location.search);if(!pi)try{pi=!!sessionStorage.getItem('waxseal-pi')}catch(e){}if(pi)d.classList.add('has-pi')})();</script>
+<script>(function(){var d=document.documentElement;d.classList.add('js');try{var t=localStorage.getItem('waxseal-theme');if(t==='light'||t==='dark')d.setAttribute('data-theme',t)}catch(e){}var n=navigator,u=n.userAgent,p=(n.userAgentData&&n.userAgentData.platform)||n.platform||'',o='other';if(/Android|iPhone|iPad|iPod/i.test(u)||(/Mac/.test(p)&&n.maxTouchPoints>1))o='mobile';else if(/Mac/i.test(p))o='macos';else if(/Win/i.test(p))o='windows';else if(/Linux|X11/i.test(p)&&!/CrOS/.test(u))o='linux';d.setAttribute('data-os',o)})();</script>
 <link rel="preload" href="/waxseal-site/assets/fonts/newsreader-roman.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/waxseal-site/assets/fonts/inter-roman.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/waxseal-site/assets/site.css?v=e4c3c2357b" integrity="sha384-3Jp++hNFHyX+Y4MQv1vYfWHX8hJeyYv0FN3sk6SiCvHjxy0OxgvkEFcYilgHeXGi">
+<link rel="stylesheet" href="/waxseal-site/assets/site.css?v=ed43a6c457" integrity="sha384-bgwX5vXOauFsBKHg6Kr4Z0wPLGZvgAPrPKt1Y6LAlH8zmuWWClFu0mIbD3SD8x9T">
 <meta name="description" content="What changed in each release of Waxseal, the private on-device meeting recorder and note-taker.">
 <link rel="canonical" href="https://nearbycoder.github.io/waxseal-site/changelog/">
 
@@ -35,11 +35,12 @@
 <meta name="twitter:image" content="https://nearbycoder.github.io/waxseal-site/assets/og/changelog.png">
 <meta name="twitter:image:alt" content="Changelog — Waxseal">
 
-<script src="/waxseal-site/assets/js/site.js?v=f7c63709e5" integrity="sha384-9jPShNnvVAzBsu4I5dxCHyFjnboJ/5R51JWxWHlue/G4lq5M8gjxUACB0CNA8Kxr" defer></script>
+<script src="/waxseal-site/assets/js/site.js?v=753e22f924" integrity="sha384-PU6UjFjrp0xbc7hWrXQqjDhrXkQaf4ZnSYkrplPeiSXV1mIf51CYQXzBSrZdSDGX" defer></script>
 </head>
 <body class="page-doc page-changelog" data-base="/waxseal-site">
 <a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header">
+  <div class="read-progress" aria-hidden="true"></div>
   <div class="wrap header-inner">
     <a class="brand" href="/waxseal-site/">
       <img class="brand-mark" src="/waxseal-site/assets/brand/waxseal-mark.svg" width="30" height="30" alt="" decoding="async">
@@ -54,17 +55,20 @@
         <li><a href="/waxseal-site/#features">Features</a></li>
         <li><a href="/waxseal-site/#privacy">Privacy</a></li>
         <li><a href="/waxseal-site/#professions">Professions</a></li>
-        <li><a href="/waxseal-site/#pricing">Pricing</a></li>
+        <li><a href="/waxseal-site/#open-source">Open source</a></li>
         <li><a href="/waxseal-site/#faq">FAQ</a></li>
         <li><a href="/waxseal-site/#download">Download</a></li>
-        <li class="nav-buy"><a href="/waxseal-site/buy/">Buy a license</a></li>
+        <li class="nav-gh"><a href="https://github.com/nearbycoder/waxseal">View source on GitHub</a></li>
       </ul>
     </nav>
     <div class="header-actions">
-      <button class="theme-toggle" type="button" aria-pressed="false" title="Dark theme">
-        <svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor" stroke="none"/></svg><span class="vh">Dark theme</span>
+      <a class="icon-link header-gh" href="https://github.com/nearbycoder/waxseal" aria-label="Waxseal on GitHub" title="View source on GitHub">
+        <svg class="icon" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path fill="currentColor" stroke="none" d="M12 2.2A9.8 9.8 0 0 0 8.9 21.3c.49.09.67-.21.67-.47v-1.66c-2.73.59-3.3-1.31-3.3-1.31-.45-1.14-1.09-1.44-1.09-1.44-.89-.61.07-.6.07-.6.99.07 1.51 1.01 1.51 1.01.87 1.5 2.3 1.07 2.86.82.09-.64.34-1.07.62-1.31-2.18-.25-4.47-1.09-4.47-4.85 0-1.07.38-1.95 1.01-2.64-.1-.25-.44-1.25.1-2.6 0 0 .83-.26 2.71 1.01a9.4 9.4 0 0 1 4.94 0c1.88-1.27 2.71-1.01 2.71-1.01.54 1.35.2 2.35.1 2.6.63.69 1.01 1.57 1.01 2.64 0 3.77-2.29 4.6-4.48 4.84.35.31.67.91.67 1.84v2.73c0 .26.18.57.68.47A9.8 9.8 0 0 0 12 2.2Z"/></svg>
+      </a>
+      <button class="theme-toggle" type="button" aria-pressed="false" title="Toggle light and dark theme">
+        <svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor" stroke="none"/></svg><span class="vh">Toggle light and dark theme</span>
       </button>
-      <a class="btn btn-wax btn-sm header-buy" href="/waxseal-site/buy/">Buy</a>
+      <a class="btn btn-wax btn-sm header-dl" href="/waxseal-site/#download">Download</a>
     </div>
   </div>
 </header>
@@ -75,40 +79,60 @@
     <header class="doc-head">
       <p class="kicker"><span class="kicker-label">Changelog</span></p>
       <h1 id="doc-title">Changelog</h1>
-      <p class="lede">What changed in each release. Pre-releases are marked. Downloads for every version are on <a href="https://github.com/nearbycoder/waxseal-site/releases">GitHub Releases</a>.</p>
+      <p class="lede">What changed in each release. Pre-releases are marked. Downloads for every version are on <a href="https://github.com/nearbycoder/waxseal/releases">GitHub Releases</a>.</p>
       
     </header>
     <div class="doc-body">
       
       <div class="prose">
-<div class="changelog-intro"><p>All notable changes to Waxseal. Versions follow <a href="https://semver.org">Semantic Versioning</a>;
-every 1.x release is included with a Waxseal 1 license.</p></div><ol class="changelog">
+<div class="changelog-intro"><p>All notable changes to Waxseal. Versions follow <a href="https://semver.org">Semantic Versioning</a>.</p></div><ol class="changelog">
+<li class="release" id="v1-0-0">
+        <div class="release-meta">
+          <h2 class="release-version"><a href="#v1-0-0">1.0.0</a></h2>
+          <p class="release-date"><time datetime="2026-12-01">December 1, 2026</time></p>
+          
+        </div>
+        <div class="release-body prose"><p>First stable release — <strong>100% free and open source under the MIT License</strong>.</p>
+<h3 id="v1-0-0-changed-removed">Changed &amp; removed</h3>
+<ul>
+<li><strong>Open-sourced under MIT:</strong> removed the 14-day trial, offline license activation, <code>waxseal://</code> license URL scheme, checkout service, and all paywalls. Every feature is unlocked for everyone with no account.</li>
+<li><strong>Seamless upgrade from <code>1.0.0-beta.1</code>:</strong> launching <code>1.0.0</code> automatically cleans up legacy <code>trial</code> and <code>license_key</code> fields from <code>preferences.json</code>, deletes any leftover <code>license.key</code> file, and removes the old <code>io.github.nearbycoder.waxseal.trial</code> keychain item.</li>
+<li><strong>Unified About &amp; Updates section</strong> in Settings showing version, MIT license badge, source repository link, consent guide, privacy policy, third-party notices, and update checks.</li>
+<li><strong>Free cross-platform releases on GitHub:</strong> macOS universal <code>.dmg</code>, Windows x64 installer and portable <code>.zip</code>, and Linux x86-64 <code>.AppImage</code> and <code>.deb</code> with stable asset filenames and <code>SHA256SUMS</code>.</li>
+</ul>
+<h3 id="v1-0-0-added-polished">Added &amp; polished</h3>
+<ul>
+<li><strong>Appearance switcher in Settings:</strong> choose <em>System</em>, <em>Light (Paper)</em>, or <em>Dark (Lamplight)</em> live inside Settings.</li>
+<li><strong>UI polish pass:</strong>
+<ul>
+<li>Redesigned the live recording panel into a crisp two-row layout that stays balanced from <code>860×580</code> to <code>1600×1000</code>.</li>
+<li>Separated the warm parchment/lamplight sidebar from the reading pane with a full-height hairline divider and removed the duplicate meeting title from the toolbar.</li>
+<li>Upgraded dark-mode wax red contrast (<code>#B53B30</code> fills with warm ivory text and <code>#E57265</code> accent ink), light-mode switch thumbs, and disabled primary button contrast.</li>
+<li>Fixed the consent dialog’s template picker to use a bordered full-width field and widened the export menu with a section divider.</li>
+<li>Fixed default window dimensions (<code>980×680</code>, min <code>860×580</code>) to fit comfortably inside <code>1024×768</code> displays and fixed dialog initial focus (Cancel on destructive confirmations, main action elsewhere).</li>
+</ul></li>
+<li><strong>Complete public documentation:</strong> comprehensive <code>README.md</code>, <code>docs/BUILDING.md</code>, <code>docs/USER-GUIDE.md</code>, <code>docs/TROUBLESHOOTING.md</code>, Mermaid architecture diagram, community files, and <code>cargo xtask screenshots</code> pipeline.</li>
+</ul>
+<blockquote>
+<p><strong>Known release notes:</strong> macOS builds run Metal GPU acceleration on both Apple silicon and Intel Macs. Official Windows and Linux <code>1.0.0</code> packages currently run the speech and notes engines on the CPU (x86-64 with AVX2); Vulkan GPU engines can be built from source. Builds are currently unsigned; see <a href="https://github.com/nearbycoder/waxseal/blob/main/README.md#getting-started">Getting started</a>.</p>
+</blockquote></div>
+      </li>
 <li class="release" id="v1-0-0-beta-1">
         <div class="release-meta">
           <h2 class="release-version"><a href="#v1-0-0-beta-1">1.0.0-beta.1</a></h2>
-          <p class="release-date"><time datetime="2026-12">December 2026</time></p>
+          <p class="release-date"><time datetime="2026-12-01">December 1, 2026</time></p>
           <p class="release-tag">Pre-release</p>
         </div>
-        <div class="release-body prose"><p>The first public build. Unsigned pre-release for macOS, Windows and Linux.</p>
+        <div class="release-body prose"><p>The first public test build (unsigned pre-release for macOS, Windows, and Linux).</p>
 <ul>
-<li>Record both sides of any call — microphone as <strong>Me</strong>, system audio as <strong>Them</strong> — or a
-meeting in the room.</li>
-<li>Near-live, on-device transcription with whisper.cpp; automatic language detection and custom
-vocabulary.</li>
-<li>Structured notes from a local model (llama.cpp): summary, decisions, action items,
-follow-ups, in profession templates — legal memo, SOAP and DAP progress notes, consulting
-recap, sales call, interview, lecture — or your own.</li>
-<li>Full-text search across every meeting; export to Markdown, PDF and Word, or copy.</li>
-<li>Encryption at rest with the key in your OS keychain or behind a passcode; optional deletion
-of audio after transcription.</li>
-<li>Consent reminder before every recording, with a guide to recording-consent laws.</li>
-<li>Meeting detection for Zoom, Teams, Webex, FaceTime and browser calls (optional).</li>
-<li>14-day trial with every feature; offline license activation.</li>
-</ul>
-<p>In this pre-release the Windows and Linux builds run the speech and notes engines on the CPU
-(an x86-64 processor with AVX2); GPU engines for Windows and Linux come in a later build. The Mac
-build uses the GPU (Metal). The builds are not code-signed yet: the download section explains how
-to open them.</p></div>
+<li>Record both sides of any call — microphone as <strong>Me</strong>, system audio as <strong>Them</strong> — or a meeting in the room.</li>
+<li>Near-live, on-device transcription with <code>whisper.cpp</code>; automatic language detection and custom vocabulary.</li>
+<li>Structured notes from a local model (<code>llama.cpp</code>): summary, decisions, action items, follow-ups, across 9 built-in profession templates — general meeting, legal memo, SOAP and DAP progress notes, consulting recap, sales call, interview, client review, and lecture — or your own templates.</li>
+<li>Full-text search across every meeting; export to Markdown, PDF, and Word (<code>.docx</code>), or copy as rich text.</li>
+<li>Encryption at rest (<code>XChaCha20-Poly1305</code>) with OS keychain or Argon2id passcode protection and optional deletion of audio after transcription.</li>
+<li>Mandatory consent reminder before every recording with a built-in recording-consent guide.</li>
+<li>Optional meeting detection for Zoom, Teams, Webex, FaceTime, and browser calls.</li>
+</ul></div>
       </li>
 </ol>
       </div>
@@ -123,40 +147,42 @@ to open them.</p></div>
       <div class="footer-brand">
         <a class="brand brand-lg" href="/waxseal-site/"><img class="brand-mark" src="/waxseal-site/assets/brand/waxseal-mark.svg" width="44" height="44" alt="" decoding="async"><span class="brand-name">Waxseal</span></a>
         <p class="footer-tagline">Meeting notes, <em>sealed.</em></p>
-        <p class="footer-note">A private meeting recorder and note-taker for macOS, Windows and Linux. Everything runs on your own computer.</p>
+        <p class="footer-note">Free, open-source private meeting recorder and note-taker for macOS, Windows and Linux. Everything runs on your own computer.</p>
       </div>
       <nav class="footer-col" aria-label="Product">
         <h2 class="footer-head">Product</h2>
         <ul>
           <li><a href="/waxseal-site/#features">Features</a></li>
           <li><a href="/waxseal-site/#privacy">Privacy</a></li>
-          <li><a href="/waxseal-site/#pricing">Pricing</a></li>
+          <li><a href="/waxseal-site/#professions">Professions</a></li>
           <li><a href="/waxseal-site/#download">Download</a></li>
           <li><a href="/waxseal-site/changelog/">Changelog</a></li>
         </ul>
       </nav>
-      <nav class="footer-col" aria-label="Help">
-        <h2 class="footer-head">Help</h2>
+      <nav class="footer-col" aria-label="Open source">
+        <h2 class="footer-head">Open source</h2>
         <ul>
-          <li><a href="/waxseal-site/recover/">Recover a license</a></li>
-          <li><a href="/waxseal-site/consent/">Recording-consent guide</a></li>
-          <li><a href="/waxseal-site/#faq">Questions</a></li>
-          <li><a href="https://github.com/nearbycoder/waxseal-site/releases/tag/v1.0.0-beta.1">Releases on GitHub</a></li>
+          <li><a href="https://github.com/nearbycoder/waxseal">Source code on GitHub</a></li>
+          <li><a href="https://github.com/nearbycoder/waxseal/blob/main/docs/USER-GUIDE.md">User guide</a></li>
+          <li><a href="https://github.com/nearbycoder/waxseal/blob/main/docs/BUILDING.md">Build from source</a></li>
+          <li><a href="https://github.com/nearbycoder/waxseal/blob/main/ARCHITECTURE.md">Architecture</a></li>
+          <li><a href="https://github.com/nearbycoder/waxseal/releases/tag/v1.0.0">Releases &amp; checksums</a></li>
         </ul>
       </nav>
-      <nav class="footer-col" aria-label="Legal">
-        <h2 class="footer-head">Legal</h2>
+      <nav class="footer-col" aria-label="Trust and legal">
+        <h2 class="footer-head">Trust &amp; legal</h2>
         <ul>
           <li><a href="/waxseal-site/privacy/">Privacy policy</a></li>
-          <li><a href="/waxseal-site/terms/">Terms of sale &amp; EULA</a></li>
-          <li><a href="/waxseal-site/refund/">Refund policy</a></li>
-          <li><a href="/waxseal-site/notices/">Open-source notices</a></li>
+          <li><a href="/waxseal-site/consent/">Recording-consent guide</a></li>
+          <li><a href="/waxseal-site/notices/">Third-party notices</a></li>
+          <li><a href="https://github.com/nearbycoder/waxseal/blob/main/LICENSE">MIT License</a></li>
+          <li><a href="https://github.com/nearbycoder/waxseal/issues">Report an issue</a></li>
         </ul>
       </nav>
     </div>
     <div class="colophon">
-      <p><span class="colophon-head">Colophon.</span> Set in Newsreader, Inter and IBM Plex Mono, served from this site. No analytics, no tracking and no cookies here, except on the checkout page, where Stripe’s script handles payment and fraud prevention.</p>
-      <p class="colophon-meta"><span>© 2026 Waxseal</span><span>Version 1.0.0-beta.1 (pre-release)</span></p>
+      <p><span class="colophon-head">Colophon.</span> Set in Newsreader, Inter and IBM Plex Mono, self-hosted from this site. Zero analytics, zero cookies and zero third-party scripts anywhere. Released under the MIT License.</p>
+      <p class="colophon-meta"><span>MIT License · Waxseal</span><span>Version 1.0.0</span></p>
     </div>
   </div>
 </footer>
