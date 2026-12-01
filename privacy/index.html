@@ -107,14 +107,16 @@
 <h2 id="the-waxseal-app">The Waxseal app</h2>
 <h3 id="what-stays-on-your-computer">What stays on your computer</h3>
 <p>Everything you record or create in Waxseal stays on your computer: recordings, transcripts, notes and summaries, the search index, your templates and custom vocabulary, and your license key.</p>
-<p>Your library is encrypted at rest with XChaCha20-Poly1305. The encryption key is kept in your operating system’s keychain or, if you choose, derived from a passcode of your own with Argon2id. You can have Waxseal delete each recording’s audio as soon as it has been transcribed.</p>
+<p>Your library (recordings, transcripts, notes and templates) is encrypted at rest with XChaCha20-Poly1305. The encryption key is kept in your operating system’s keychain or, if you set a passcode, locked with a key derived from that passcode using Argon2id. Where no keychain is available (some Linux desktops), the key is kept in a file in your account that only you can read. You can have Waxseal delete the audio of each recording or imported file as soon as it has been transcribed.</p>
+<p>Your settings, including your license key, are kept unencrypted in Waxseal’s settings file, so the app can check your license before the library is unlocked. The license key contains the email address and name it was issued to.</p>
 <p>We never receive a copy of any of this. We have no way to read, recover or restore your library, and no way to reset a passcode you set.</p>
 <h3 id="what-the-app-sends-over-the-network">What the app sends over the network</h3>
 <p>Waxseal connects to the internet for these purposes and no others:</p>
 <ol>
-<li><strong>Model downloads.</strong> When you first set Waxseal up, and if you later add a model, it downloads speech-recognition and language-model files from Hugging Face (huggingface.co) at fixed addresses, and checks each file against a SHA-256 checksum before using it. Hugging Face receives the request as any web server would, including your IP address and the app’s user agent, and its own privacy policy applies to that request. Nothing about you or your meetings is included.</li>
-<li><strong>Update checks.</strong> Waxseal requests a small public file from this website to learn whether a newer version exists. The request contains nothing about you or your meetings. You can switch update checks off in the app’s settings.</li>
+<li><strong>Model downloads.</strong> When you first set Waxseal up, and if you later add a model, it downloads speech-recognition and language-model files from Hugging Face (huggingface.co, which may redirect to its download servers) at fixed addresses, and checks each file against a SHA-256 checksum before using it. Hugging Face receives the request as any web server would, including your IP address and the app’s user agent, and its own privacy policy applies to that request. Nothing about you or your meetings is included.</li>
+<li><strong>Update checks.</strong> Soon after it starts, and then once a day while it keeps running, Waxseal requests a small public file from this website to learn whether a newer version exists. The request contains nothing about you or your meetings beyond what any web request carries (your IP address, and a user agent naming the app and its version). You can switch update checks off in the app’s settings.</li>
 </ol>
+<p>Buttons such as <strong>Buy</strong>, <strong>Help</strong> and <strong>Third-party notices</strong> open pages of this website in your web browser, which then works as any website visit does (see below). Meeting detection, when you turn it on, looks only at which apps are running and whether the microphone is in use, on your computer; nothing is sent anywhere.</p>
 <p>There is no telemetry, analytics, crash reporting or advertising identifier in the app.</p>
 <p>License activation happens offline. Your license key is a signed certificate that Waxseal checks on your computer against a public key built into the app; no server is contacted.</p>
 <h3 id="recording-other-people">Recording other people</h3>
@@ -184,6 +186,7 @@
           <li><a href="/waxseal-site/privacy/">Privacy policy</a></li>
           <li><a href="/waxseal-site/terms/">Terms of sale &amp; EULA</a></li>
           <li><a href="/waxseal-site/refund/">Refund policy</a></li>
+          <li><a href="/waxseal-site/notices/">Open-source notices</a></li>
         </ul>
       </nav>
     </div>
