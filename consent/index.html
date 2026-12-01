@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-EU/op6EQhIB2wk4SUJtKts6W4pVziDEJjmhsxQR1Quc='; style-src 'self'; img-src 'self' data:; font-src 'self'; media-src 'self'; connect-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<title>Recording consent: a short guide · Waxseal</title>
+<script>(function(){var d=document.documentElement;d.classList.add('js');try{var t=localStorage.getItem('waxseal-theme');if(t==='light'||t==='dark')d.setAttribute('data-theme',t)}catch(e){}var n=navigator,u=n.userAgent,p=(n.userAgentData&&n.userAgentData.platform)||n.platform||'',o='other';if(/Android|iPhone|iPad|iPod/i.test(u)||(/Mac/.test(p)&&n.maxTouchPoints>1))o='mobile';else if(/Mac/i.test(p))o='macos';else if(/Win/i.test(p))o='windows';else if(/Linux|X11/i.test(p)&&!/CrOS/.test(u))o='linux';d.setAttribute('data-os',o);var pi=/[?&]payment_intent=/.test(location.search);if(!pi)try{pi=!!sessionStorage.getItem('waxseal-pi')}catch(e){}if(pi)d.classList.add('has-pi')})();</script>
+<link rel="preload" href="/waxseal-site/assets/fonts/newsreader-roman.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/waxseal-site/assets/fonts/inter-roman.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/waxseal-site/assets/site.css?v=e4c3c2357b" integrity="sha384-3Jp++hNFHyX+Y4MQv1vYfWHX8hJeyYv0FN3sk6SiCvHjxy0OxgvkEFcYilgHeXGi">
+<meta name="description" content="A plain-language guide to one-party and all-party consent rules for recording conversations. Draft; not legal advice.">
+<link rel="canonical" href="https://nearbycoder.github.io/waxseal-site/consent/">
+
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F6F1E7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14110E" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/waxseal-site/assets/brand/waxseal-mark.svg" type="image/svg+xml">
+<link rel="icon" href="/waxseal-site/assets/icons/icon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/waxseal-site/assets/icons/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Waxseal">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Recording consent: a short guide · Waxseal">
+<meta property="og:description" content="A plain-language guide to one-party and all-party consent rules for recording conversations. Draft; not legal advice.">
+<meta property="og:url" content="https://nearbycoder.github.io/waxseal-site/consent/">
+<meta property="og:image" content="https://nearbycoder.github.io/waxseal-site/assets/og/consent.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Recording consent: a short guide — Waxseal">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Recording consent: a short guide · Waxseal">
+<meta name="twitter:description" content="A plain-language guide to one-party and all-party consent rules for recording conversations. Draft; not legal advice.">
+<meta name="twitter:image" content="https://nearbycoder.github.io/waxseal-site/assets/og/consent.png">
+<meta name="twitter:image:alt" content="Recording consent: a short guide — Waxseal">
+
+<script src="/waxseal-site/assets/js/site.js?v=f7c63709e5" integrity="sha384-9jPShNnvVAzBsu4I5dxCHyFjnboJ/5R51JWxWHlue/G4lq5M8gjxUACB0CNA8Kxr" defer></script>
+</head>
+<body class="page-doc" data-base="/waxseal-site">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/waxseal-site/">
+      <img class="brand-mark" src="/waxseal-site/assets/brand/waxseal-mark.svg" width="30" height="30" alt="" decoding="async">
+      <span class="brand-name">Waxseal</span>
+    </a>
+    <nav class="site-nav" aria-label="Main">
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-list">
+        <span class="nav-toggle-open"><svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 8h16M4 16h16"/></svg></span><span class="nav-toggle-close"><svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18"/></svg></span>
+        <span class="nav-toggle-label">Menu</span>
+      </button>
+      <ul class="nav-list" id="nav-list">
+        <li><a href="/waxseal-site/#features">Features</a></li>
+        <li><a href="/waxseal-site/#privacy">Privacy</a></li>
+        <li><a href="/waxseal-site/#professions">Professions</a></li>
+        <li><a href="/waxseal-site/#pricing">Pricing</a></li>
+        <li><a href="/waxseal-site/#faq">FAQ</a></li>
+        <li><a href="/waxseal-site/#download">Download</a></li>
+        <li class="nav-buy"><a href="/waxseal-site/buy/">Buy a license</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <button class="theme-toggle" type="button" aria-pressed="false" title="Dark theme">
+        <svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor" stroke="none"/></svg><span class="vh">Dark theme</span>
+      </button>
+      <a class="btn btn-wax btn-sm header-buy" href="/waxseal-site/buy/">Buy</a>
+    </div>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<div class="draft-banner" role="note">
+  <div class="wrap"><p><strong class="draft-label">Draft</strong> <span>Not legal advice — pending review.</span></p></div>
+</div>
+<article class="doc" aria-labelledby="doc-title">
+  <div class="wrap">
+    <header class="doc-head">
+      <p class="kicker"><span class="kicker-label">Guide</span></p>
+      <h1 id="doc-title">Recording consent: a short guide</h1>
+      <p class="lede">Whether you may record a conversation depends on where you and the other people are. This guide explains the common rules.</p>
+      
+    </header>
+    <div class="doc-body has-toc">
+      <nav class="toc" aria-label="Contents">
+        <p class="toc-title">Contents</p>
+        <ol>
+          <li><a href="#the-short-version">The short version</a></li>
+          <li><a href="#one-party-and-all-party-consent">One-party and all-party consent</a></li>
+          <li><a href="#united-states">United States</a></li>
+          <li><a href="#elsewhere">Elsewhere</a></li>
+          <li><a href="#professional-duties-go-further-than-the-law">Professional duties go further than the law</a></li>
+          <li><a href="#a-consent-script-you-can-read-aloud">A consent script you can read aloud</a></li>
+          <li><a href="#how-waxseal-helps">How Waxseal helps</a></li>
+        </ol>
+      </nav>
+      <div class="prose">
+<blockquote>
+<p><strong>Draft — not legal advice — pending review by the owner.</strong> Laws change and differ by place
+and by situation. This page is a plain-language orientation, not an answer for your case.
+When in doubt, ask everyone for consent and ask a lawyer licensed where you work.</p>
+</blockquote>
+<h2 id="the-short-version">The short version</h2>
+<p><strong>Tell everyone you are recording, and get their agreement before you start.</strong> That is the
+rule that works everywhere, it is what most professional codes expect, and it is why Waxseal
+asks you to confirm consent before every recording.</p>
+<h2 id="one-party-and-all-party-consent">One-party and all-party consent</h2>
+<ul>
+<li><strong>One-party consent:</strong> a conversation may be recorded if <em>one</em> participant consents. If you
+are in the conversation, your own consent can be enough.</li>
+<li><strong>All-party (two-party) consent:</strong> <em>every</em> participant must consent. Recording without
+everyone’s agreement can be a crime and can create civil liability.</li>
+</ul>
+<p>A call between places with different rules should be treated under the <strong>stricter</strong> rule.
+A remote meeting often spans several jurisdictions at once.</p>
+<h2 id="united-states">United States</h2>
+<ul>
+<li><strong>Federal law</strong> is one-party consent for participants (18 U.S.C. § 2511(2)(d)), unless the
+recording is made to commit a crime or tort.</li>
+<li><strong>States that require all parties’ consent for at least some conversations</strong> (commonly
+listed; details and exceptions vary): California, Connecticut (civil liability for phone
+and electronic communications), Delaware, Florida, Illinois (private conversations),
+Maryland, Massachusetts, Michigan (interpretation disputed), Montana, Nevada (telephone
+calls, by court interpretation), New Hampshire, Oregon (in-person conversations),
+Pennsylvania and Washington.</li>
+<li>Most other states follow one-party consent, but some add rules for hidden devices, private
+places or specific professions.</li>
+</ul>
+<h2 id="elsewhere">Elsewhere</h2>
+<ul>
+<li><strong>Canada:</strong> the Criminal Code permits a participant to record (one-party). Businesses and
+professionals are also covered by privacy law (PIPEDA or provincial equivalents) and should
+tell people why a conversation is recorded and how it will be used.</li>
+<li><strong>United Kingdom:</strong> a participant may generally record for their own use, but organisations
+need a lawful basis under UK GDPR, must inform people, and face limits on disclosure.</li>
+<li><strong>European Union:</strong> GDPR requires a lawful basis and transparency for recording identifiable
+people, and several member states make secret recording of private conversations a crime
+(for example Germany, StGB § 201, and France, Code pénal art. 226-1).</li>
+<li><strong>Australia:</strong> rules differ by state and territory. New South Wales, South Australia, Western
+Australia, Tasmania and the ACT generally require the consent of all parties, with
+exceptions; Queensland, Victoria and the Northern Territory allow a participant to record but
+restrict publishing. Federal law separately restricts intercepting phone calls.</li>
+<li><strong>Everywhere else:</strong> check local law before recording.</li>
+</ul>
+<h2 id="professional-duties-go-further-than-the-law">Professional duties go further than the law</h2>
+<ul>
+<li><strong>Attorneys:</strong> bar rules and ethics opinions differ by state; recording clients, opposing
+counsel or witnesses may require consent even where the law does not. Consider privilege and
+work-product implications of keeping recordings.</li>
+<li><strong>Therapists and clinicians:</strong> obtain the client’s informed, preferably written, consent.
+Recordings and notes may form part of the clinical record and be subject to health-privacy
+law (in the US, HIPAA). Waxseal keeps everything on your device, but you remain responsible
+for how you store, share and retain it.</li>
+<li><strong>Journalists:</strong> follow your newsroom’s standards and the law where each party is located.</li>
+<li><strong>Financial advisors and other regulated firms:</strong> recordkeeping rules may require you to
+retain or supervise business communications. Check before turning on <em>Delete audio after
+transcription</em>.</li>
+</ul>
+<h2 id="a-consent-script-you-can-read-aloud">A consent script you can read aloud</h2>
+<blockquote>
+<p>“Before we start: I’d like to record this conversation so I can take accurate notes. The
+recording stays on my computer — it isn’t uploaded anywhere — and I’ll only use it for my
+notes on this matter. Is that all right with everyone?”</p>
+</blockquote>
+<p>Wait for each person to agree. If anyone declines, don’t record.</p>
+<h2 id="how-waxseal-helps">How Waxseal helps</h2>
+<ul>
+<li>A consent reminder before every recording, with this script one click away.</li>
+<li>Recordings, transcripts and notes stay on your computer, encrypted at rest.</li>
+<li>Optional deletion of audio as soon as it has been transcribed.</li>
+<li>Export only what you choose to share.</li>
+</ul>
+      </div>
+    </div>
+    
+  </div>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand brand-lg" href="/waxseal-site/"><img class="brand-mark" src="/waxseal-site/assets/brand/waxseal-mark.svg" width="44" height="44" alt="" decoding="async"><span class="brand-name">Waxseal</span></a>
+        <p class="footer-tagline">Meeting notes, <em>sealed.</em></p>
+        <p class="footer-note">A private meeting recorder and note-taker for macOS, Windows and Linux. Everything runs on your own computer.</p>
+      </div>
+      <nav class="footer-col" aria-label="Product">
+        <h2 class="footer-head">Product</h2>
+        <ul>
+          <li><a href="/waxseal-site/#features">Features</a></li>
+          <li><a href="/waxseal-site/#privacy">Privacy</a></li>
+          <li><a href="/waxseal-site/#pricing">Pricing</a></li>
+          <li><a href="/waxseal-site/#download">Download</a></li>
+          <li><a href="/waxseal-site/changelog/">Changelog</a></li>
+        </ul>
+      </nav>
+      <nav class="footer-col" aria-label="Help">
+        <h2 class="footer-head">Help</h2>
+        <ul>
+          <li><a href="/waxseal-site/recover/">Recover a license</a></li>
+          <li><a href="/waxseal-site/consent/">Recording-consent guide</a></li>
+          <li><a href="/waxseal-site/#faq">Questions</a></li>
+          <li><a href="https://github.com/nearbycoder/waxseal-site/releases/tag/v1.0.0-beta.1">Releases on GitHub</a></li>
+        </ul>
+      </nav>
+      <nav class="footer-col" aria-label="Legal">
+        <h2 class="footer-head">Legal</h2>
+        <ul>
+          <li><a href="/waxseal-site/privacy/">Privacy policy</a></li>
+          <li><a href="/waxseal-site/terms/">Terms of sale &amp; EULA</a></li>
+          <li><a href="/waxseal-site/refund/">Refund policy</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="colophon">
+      <p><span class="colophon-head">Colophon.</span> Set in Newsreader, Inter and IBM Plex Mono, served from this site. No analytics, no tracking and no cookies here, except on the checkout page, where Stripe’s script handles payment and fraud prevention.</p>
+      <p class="colophon-meta"><span>© 2026 Waxseal</span><span>Version 1.0.0-beta.1 (pre-release)</span></p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
