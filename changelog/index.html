@@ -8,7 +8,7 @@
 <script>(function(){var d=document.documentElement;d.classList.add('js');try{var t=localStorage.getItem('waxseal-theme');if(t==='light'||t==='dark')d.setAttribute('data-theme',t)}catch(e){}var n=navigator,u=n.userAgent,p=(n.userAgentData&&n.userAgentData.platform)||n.platform||'',o='other';if(/Android|iPhone|iPad|iPod/i.test(u)||(/Mac/.test(p)&&n.maxTouchPoints>1))o='mobile';else if(/Mac/i.test(p))o='macos';else if(/Win/i.test(p))o='windows';else if(/Linux|X11/i.test(p)&&!/CrOS/.test(u))o='linux';d.setAttribute('data-os',o)})();</script>
 <link rel="preload" href="/waxseal-site/assets/fonts/newsreader-roman.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/waxseal-site/assets/fonts/inter-roman.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/waxseal-site/assets/site.css?v=ed43a6c457" integrity="sha384-bgwX5vXOauFsBKHg6Kr4Z0wPLGZvgAPrPKt1Y6LAlH8zmuWWClFu0mIbD3SD8x9T">
+<link rel="stylesheet" href="/waxseal-site/assets/site.css?v=2e60276a3a" integrity="sha384-7PyXjBSxAGM/6Yyf7Z5h+uqJu47SynbMuFw8eN7CBIqzkbcRG3yw2QooGnt6lO6V">
 <meta name="description" content="What changed in each release of Waxseal, the private on-device meeting recorder and note-taker.">
 <link rel="canonical" href="https://nearbycoder.github.io/waxseal-site/changelog/">
 
@@ -35,7 +35,7 @@
 <meta name="twitter:image" content="https://nearbycoder.github.io/waxseal-site/assets/og/changelog.png">
 <meta name="twitter:image:alt" content="Changelog — Waxseal">
 
-<script src="/waxseal-site/assets/js/site.js?v=753e22f924" integrity="sha384-PU6UjFjrp0xbc7hWrXQqjDhrXkQaf4ZnSYkrplPeiSXV1mIf51CYQXzBSrZdSDGX" defer></script>
+<script src="/waxseal-site/assets/js/site.js?v=b7f1771517" integrity="sha384-44FkUAY0DHMAQ2kNTEpdwsfsSe/xIvTokrdIAq8LD8J7swY+bIOrx8oYF2/UAchS" defer></script>
 </head>
 <body class="page-doc page-changelog" data-base="/waxseal-site">
 <a class="skip-link" href="#main">Skip to content</a>
@@ -86,6 +86,35 @@
       
       <div class="prose">
 <div class="changelog-intro"><p>All notable changes to Waxseal. Versions follow <a href="https://semver.org">Semantic Versioning</a>.</p></div><ol class="changelog">
+<li class="release" id="v1-0-1">
+        <div class="release-meta">
+          <h2 class="release-version"><a href="#v1-0-1">1.0.1</a></h2>
+          <p class="release-date"><time datetime="2026-12-12">December 12, 2026</time></p>
+          
+        </div>
+        <div class="release-body prose"><p>Performance, reliability, and dependency maintenance release across the core library, audio pipeline, local AI workers, desktop UI, and website.</p>
+<h3 id="v1-0-1-performance-architecture">Performance &amp; architecture</h3>
+<ul>
+<li><strong>Crypto &amp; vault hardening:</strong> single-allocation in-place XChaCha20-Poly1305 encryption/decryption, cached stream cipher state, zeroized plaintext and key buffers (<code>Zeroizing</code>), durable <code>sync_all()</code> + temp-file cleanup on atomic writes, and path-traversal guards on all audio store lookups.</li>
+<li><strong>Search &amp; meeting detection:</strong> zero-allocation ASCII folding, compact index offset maps (~89% smaller index memory on ASCII transcripts), O(1) index upsert/remove/lookup, merged overlapping highlights, zero-allocation case-insensitive process matching, and persistent <code>sysinfo::System</code> reuse in the call watcher.</li>
+<li><strong>Audio pipeline &amp; local engines:</strong> precomputed polyphase Blackman-windowed sinc resampler (fast integer-ratio path + 256-phase LUT), zero-copy <code>F32</code> capture callbacks, event-driven capture shutdown, zeroized/reused sealed audio scratch buffers, streaming 16 KiB IPC PCM framing, proper child reaping to prevent zombie workers, and persistent <code>LlamaContext</code>/<code>LlamaBatch</code> KV-cache reuse across summarization passes in <code>waxseal-llm</code>.</li>
+<li><strong>Transcript, notes &amp; export engines:</strong> UTF-8-safe zero-allocation marker stripping and echo detection, zero-clone LLM prompt speaker views, CJK-aware token chunking, cached built-in templates, streaming HTML/DOCX XML escaping with cached static OOXML parts, cached bundled PDF fonts, reused <code>rustybuzz</code> buffers, and single-pass table shaping.</li>
+<li><strong>Desktop UI, services &amp; website:</strong> cached light/dark <code>Ink</code> and <code>Kit</code> palettes, cached tray icon bitmaps, off-thread PDF/DOCX exports and audio device enumeration, atomic state-version checks in the recorder loop, streaming SHA-256 hashing in <code>xtask</code> and <code>packaging/release.sh</code>, parallelized website builds and WebP encoding, and layout-thrash-free scroll/reveal scripts.</li>
+</ul>
+<h3 id="v1-0-1-bug-fixes">Bug fixes</h3>
+<ul>
+<li><strong>Playback scrubber:</strong> fixed the playback clock thread failing to restart after pausing and resuming or seeking a recording.</li>
+<li><strong>Passcode idle auto-lock:</strong> scheduled wakeups in the UI event loop so idle locking fires reliably even when the window receives no input.</li>
+<li><strong>Template editor:</strong> preserved section IDs when reordering or removing sections in custom or edited templates.</li>
+<li><strong>Playback seek race:</strong> guarded concurrent playback seeks with a generation counter.</li>
+<li><strong>Summarization &amp; JSON repair:</strong> replaced fragile transcript string matching for map-reduce detection, bounded overlong CJK lines within the context token budget, and repaired truncated <code>\uXXXX</code> escapes and dangling object keys.</li>
+<li><strong>Bookmark persistence:</strong> persisted live recording bookmarks immediately instead of waiting for recording end.</li>
+</ul>
+<h3 id="v1-0-1-dependencies">Dependencies</h3>
+<ul>
+<li>Updated Rune (<code>rune</code>, <code>rune-kit</code>, <code>rune-notify</code>, <code>rune-mac</code>, and patches) to <code>0d44733c</code>, <code>symphonia</code> to <code>0.6</code> (with SIMD and AIFF/CAF support), <code>base64</code> to <code>0.23</code>, <code>getrandom</code> to <code>0.4</code>, <code>windows-registry</code> to <code>0.101</code>, <code>resvg</code> to <code>0.50</code>, <code>html-validate</code> to <code>11.28.0</code>, and refreshed <code>Cargo.lock</code> and <code>THIRD_PARTY_NOTICES.md</code>.</li>
+</ul></div>
+      </li>
 <li class="release" id="v1-0-0">
         <div class="release-meta">
           <h2 class="release-version"><a href="#v1-0-0">1.0.0</a></h2>
@@ -166,7 +195,7 @@
           <li><a href="https://github.com/nearbycoder/waxseal/blob/main/docs/USER-GUIDE.md">User guide</a></li>
           <li><a href="https://github.com/nearbycoder/waxseal/blob/main/docs/BUILDING.md">Build from source</a></li>
           <li><a href="https://github.com/nearbycoder/waxseal/blob/main/ARCHITECTURE.md">Architecture</a></li>
-          <li><a href="https://github.com/nearbycoder/waxseal/releases/tag/v1.0.0">Releases &amp; checksums</a></li>
+          <li><a href="https://github.com/nearbycoder/waxseal/releases/tag/v1.0.1">Releases &amp; checksums</a></li>
           <li><a href="https://buymeacoffee.com/nearbycoder"><svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 9h13v7a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4zM17 10h1a3 3 0 0 1 0 6h-1M8 3v2M13 3v2"/></svg> Buy me a coffee</a></li>
         </ul>
       </nav>
@@ -183,7 +212,7 @@
     </div>
     <div class="colophon">
       <p><span class="colophon-head">Colophon.</span> Set in Newsreader, Inter and IBM Plex Mono, self-hosted from this site. Zero analytics, zero cookies and zero third-party scripts anywhere. Released under the MIT License.</p>
-      <p class="colophon-meta"><span>MIT License · Waxseal</span><span>Version 1.0.0</span></p>
+      <p class="colophon-meta"><span>MIT License · Waxseal</span><span>Version 1.0.1</span></p>
     </div>
   </div>
 </footer>
